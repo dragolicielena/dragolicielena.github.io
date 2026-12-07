@@ -254,4 +254,106 @@
 
     showTaskDetail('task-2');
   }
+
+  // Interactive Bastion Edge Email Design System Preview Studio (Case Study 04)
+  const bastionStudio = document.getElementById('bastion-preview-studio');
+  if (bastionStudio) {
+    const bastionCatalog = {
+      verify1: {
+        file: '../emails/bastion-edge/01-verify-welcome.html',
+        subject: 'Confirm your email to start protecting your site',
+        preheader: 'Confirm your email so we can hand you the controls. Four quick steps to keep your site safe.',
+        context: 'Trigger: New Signup (Immediate) · Modules: Hero + 4-Step Progress + 24/7 Live Human Escape Hatch'
+      },
+      verify2: {
+        file: '../emails/bastion-edge/02-verify-nudge.html',
+        subject: 'One click and your dashboard opens',
+        preheader: 'Quick reminder: confirm your email in one click to open your Bastion Edge dashboard.',
+        context: 'Trigger: Signup + 24h (Unverified only) · Modules: Hero + Envelope Line-Art + Frictionless 2-Line CTA'
+      },
+      verify3: {
+        file: '../emails/bastion-edge/03-verify-value.html',
+        subject: 'See what the free plan protects right away',
+        preheader: 'One domain, 500k monthly requests protected, and no credit card needed.',
+        context: 'Trigger: Signup + 48h (Unverified only) · Modules: Hero + 3-Row Line-Art Value Stack'
+      },
+      domain: {
+        file: '../emails/bastion-edge/04-add-domain.html',
+        subject: 'Protect your site in 5 minutes (safe Monitor mode)',
+        preheader: 'Two quick fields to connect your site. New domains start in Monitor mode, so nothing breaks.',
+        context: 'Trigger: Email Verified (No Domain Added + 2h) · Modules: Annotated UI Card + Safe Monitor Reassurance'
+      },
+      digest: {
+        file: '../emails/bastion-edge/05-monthly-digest.html',
+        subject: 'Bastion Monthly: 18-point launch checklist & live sessions',
+        preheader: 'Practical guides before your next launch, two product updates, and where to meet our team live.',
+        context: 'Campaign: Monthly Knowledge Digest · Modules: 2-Col Guides + Dark Field Report + Live Q&A Rows'
+      },
+      community: {
+        file: '../emails/bastion-edge/06-community-and-event.html',
+        subject: 'Thank you for stopping by + your 7-minute setup demo',
+        preheader: 'The 7-minute bot protection walkthrough we promised, our 3-step community room, and a direct line.',
+        context: 'Trigger: Post-Event / Community Invite · Modules: 7-Min Video Card + 3-Step Starter Path + Direct Reply'
+      }
+    };
+
+    let bState = {
+      email: 'verify1',
+      view: 'desktop',
+      theme: 'light'
+    };
+
+    const bIframe = document.getElementById('bastion-iframe');
+    const bWrap = document.getElementById('bastion-frame-wrap');
+    const bStage = document.getElementById('bastion-stage');
+    const bSubject = document.getElementById('bastion-subject');
+    const bPreheader = document.getElementById('bastion-preheader');
+    const bContext = document.getElementById('bastion-context');
+    const bRawLink = document.getElementById('bastion-raw-link');
+
+    function applyBastionTheme() {
+      try {
+        const doc = bIframe.contentDocument;
+        if (!doc || !doc.documentElement) return;
+        doc.documentElement.classList.toggle('force-dark', bState.theme === 'dark');
+      } catch (e) {
+        // Ignore if opened via file://
+      }
+    }
+
+    function renderBastionStudio() {
+      const item = bastionCatalog[bState.email];
+      bSubject.textContent = item.subject;
+      bPreheader.textContent = item.preheader;
+      bContext.textContent = item.context;
+      bRawLink.href = item.file;
+
+      bWrap.classList.toggle('is-mobile', bState.view === 'mobile');
+      bStage.classList.toggle('is-dark-stage', bState.theme === 'dark');
+
+      if (bIframe.getAttribute('src') !== item.file) {
+        bIframe.setAttribute('src', item.file);
+      } else {
+        applyBastionTheme();
+      }
+    }
+
+    bIframe.addEventListener('load', applyBastionTheme);
+
+    bastionStudio.querySelectorAll('[data-b-control]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const control = btn.getAttribute('data-b-control');
+        const value = btn.getAttribute('data-b-value');
+        bState[control] = value;
+
+        bastionStudio.querySelectorAll('[data-b-control="' + control + '"]').forEach(function (sibling) {
+          sibling.classList.toggle('is-active', sibling === btn);
+        });
+
+        renderBastionStudio();
+      });
+    });
+
+    renderBastionStudio();
+  }
 })();

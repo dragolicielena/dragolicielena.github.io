@@ -6,11 +6,11 @@ Hands-on Email & Lifecycle Marketing Specialist (7+ years across B2C e-commerce 
 
 ## What Is Inside This Repository
 
-- `index.html`: Crisp editorial portfolio homepage (verified experience highlights, stack, and case study index).
-- `case-studies/d2c-wellness-lifecycle.html`: **Case Study 01 (Concept Build)** for *Sola Ritual*, a D2C wellness brand. Covers Klaviyo lifecycle architecture (quiz-driven welcome, Day-25 replenishment for repeat purchase/CLV, Day-60 win-back + sunset), A/B testing plan, and an interactive preview studio (Desktop/Mobile, Light/Dark, EN/ES).
-- `case-studies/ai-email-playbook.html`: **Case Study 02 (Real Workflow + Rubric)** covering practical AI-assisted email production (Brief -> Figma MCP -> Stripo -> Dark-Mode HTML), honest AI failure modes, a 5-point Lifecycle Strategy Evaluation Rubric, and 2 before/after teardowns.
-- `case-studies/claude-email-dashboard.html`: **Case Study 03 (Real System Design + Anonymized Demo)** showcasing a 4-module personal Claude dashboard connecting calls, Slack, Jira, LinkedIn, website updates, Stripo, and HubSpot (using 100% fictional demo data to protect confidentiality).
-- `emails/sola-wellness/`: 6 standalone, table-based, responsive, dark-mode-safe HTML email templates in English and Spanish (`welcome`, `replenishment`, `winback`).
+- `index.html`: Crisp editorial portfolio homepage (verified experience highlights, stack, and 4 case studies).
+- `case-studies/bastion-edge-design-system.html`: **Bastion Edge B2B Brand & Email Design System** (Dark Blue + Magenta, Arial + Georgia, minimal line-art, plain-language voice guide) with an interactive preview studio for 6 live dark-mode-safe HTML emails (`emails/bastion-edge/`).
+- `case-studies/d2c-wellness-lifecycle.html`: **Sola Ritual D2C Wellness Retention System** (Klaviyo lifecycle architecture, A/B testing plan, and 6 EN + ES HTML emails in `emails/sola-wellness/`).
+- `case-studies/claude-email-dashboard.html`: **Personal Claude Email Ops Dashboard** (real 4-module system architecture demonstrated via an anonymized interactive simulation with 100% fictional data).
+- `case-studies/ai-email-playbook.html`: **Practical AI Email Production & Critique Playbook** (Brief -> Figma MCP -> Stripo -> Dark-Mode HTML workflow, 5-point Lifecycle Strategy Evaluation Rubric, and 2 before/after teardowns).
 
 ## Technical Notes
 
