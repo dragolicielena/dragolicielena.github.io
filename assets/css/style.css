@@ -1224,16 +1224,15 @@ code {
   margin: 0 0 26px 0;
 }
 
-/* Lateral Animated Carpathian Bear Card */
+/* Lateral Animated Carpathian Bear (Floating Directly on White, No Box) */
 .mascot-stage {
   position: relative;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: #FFFFFF;
-  box-shadow: 0 16px 38px rgba(116, 91, 130, 0.16), 0 4px 12px rgba(116, 91, 130, 0.06);
-  padding: 18px 18px 12px 18px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
   overflow: visible;
@@ -1241,17 +1240,9 @@ code {
 
 .mascot-svg {
   width: 100%;
-  max-width: 310px;
+  max-width: 340px;
   height: auto;
   display: block;
-}
-
-.mascot-caption {
-  font-family: var(--mono);
-  font-size: 11px;
-  color: #745B82;
-  letter-spacing: 0.04em;
-  margin-top: 4px;
 }
 
 /* Smooth 7s Cycle: Typing (0-46%) -> Wave & "Hello!" (48-82%) -> Back to Typing */
