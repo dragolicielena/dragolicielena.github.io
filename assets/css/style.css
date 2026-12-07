@@ -1598,6 +1598,10 @@ code {
   align-items: start;
 }
 
+.quotes-col {
+  padding-top: 26px;
+}
+
 .quote-item {
   border-left: 2px solid var(--rule-strong);
   padding-left: 18px;
