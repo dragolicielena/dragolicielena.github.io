@@ -7,13 +7,13 @@
   --muted: #66666B;
   --rule: #E5E5E8;
   --rule-strong: #C9C9CF;
-  --accent: #9E4730;
-  --accent-hover: #7D3623;
+  --accent: #745B82;
+  --accent-hover: #5E486B;
   --accent-soft: #FFFFFF;
   --good-bg: #FFFFFF;
   --good-ink: #1F5B35;
   --warn-bg: #FFFFFF;
-  --warn-ink: #9E4730;
+  --warn-ink: #745B82;
   --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
   --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -21,9 +21,9 @@
   --radius: 20px;
   --radius-sm: 14px;
   --shadow-neutral: 0 12px 30px rgba(20, 20, 24, 0.06), 0 2px 8px rgba(20, 20, 24, 0.03);
-  --shadow-hover: 0 18px 38px rgba(20, 20, 24, 0.10), 0 4px 12px rgba(20, 20, 24, 0.04);
+  --shadow-hover: 0 18px 38px rgba(116, 91, 130, 0.14), 0 4px 12px rgba(116, 91, 130, 0.06);
   --shadow-ink: 0 10px 24px rgba(20, 20, 24, 0.20);
-  --shadow-accent: 0 10px 24px rgba(158, 71, 48, 0.24);
+  --shadow-accent: 0 12px 28px rgba(116, 91, 130, 0.30);
   --shadow-navy: 0 14px 32px rgba(11, 29, 58, 0.24);
 }
 
@@ -204,8 +204,8 @@ p {
 
 .btn-outline:hover {
   background: #FFFFFF;
-  border-color: var(--ink);
-  color: var(--ink);
+  border-color: var(--accent);
+  color: var(--accent);
   box-shadow: var(--shadow-hover);
 }
 
@@ -443,7 +443,7 @@ p {
 
 .flow-step.accent-top {
   border-top-color: var(--accent);
-  box-shadow: 0 12px 30px rgba(158, 71, 48, 0.09), 0 2px 8px rgba(158, 71, 48, 0.04);
+  box-shadow: 0 12px 30px rgba(116, 91, 130, 0.12), 0 2px 8px rgba(116, 91, 130, 0.05);
 }
 
 .flow-step-num {
@@ -710,7 +710,7 @@ code {
   border: 1px solid var(--rule);
   border-left: 3px solid var(--accent);
   border-radius: var(--radius);
-  box-shadow: 0 10px 26px rgba(158, 71, 48, 0.08), 0 2px 6px rgba(158, 71, 48, 0.03);
+  box-shadow: 0 10px 26px rgba(116, 91, 130, 0.11), 0 2px 6px rgba(116, 91, 130, 0.04);
   background: #FFFFFF;
   padding: 18px 22px;
   margin: 20px 0 24px 0;
@@ -880,7 +880,7 @@ code {
 .nudge-box {
   border: 1px solid var(--accent);
   border-radius: var(--radius-sm);
-  box-shadow: 0 8px 20px rgba(158, 71, 48, 0.12);
+  box-shadow: 0 8px 20px rgba(116, 91, 130, 0.15);
   background: var(--accent-soft);
   padding: 12px 14px;
   margin-top: 12px;
@@ -1473,12 +1473,12 @@ code {
 }
 
 .work-card:has(.thumb-sola) {
-  box-shadow: 0 14px 34px rgba(158, 71, 48, 0.13), 0 3px 10px rgba(158, 71, 48, 0.05);
+  box-shadow: 0 14px 34px rgba(116, 91, 130, 0.13), 0 3px 10px rgba(116, 91, 130, 0.05);
 }
 
 .work-card:has(.thumb-sola):hover {
   border-color: var(--accent);
-  box-shadow: 0 20px 44px rgba(158, 71, 48, 0.20);
+  box-shadow: 0 20px 44px rgba(116, 91, 130, 0.22);
 }
 
 @media (max-width: 860px) {
