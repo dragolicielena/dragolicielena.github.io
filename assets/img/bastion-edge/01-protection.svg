@@ -1,0 +1,30 @@
+<svg width="280" height="220" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bastion Edge Protection minimal line-art illustration">
+  <rect width="280" height="220" fill="#FFFFFF"/>
+  <!-- Subtle editorial background arcs -->
+  <path d="M56 172C40 152 34 124 41 96" stroke="#D5DCE8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <path d="M224 52C240 72 246 100 239 128" stroke="#D5DCE8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 5"/>
+
+  <!-- Simplified browser frame behind shield -->
+  <rect x="52" y="48" width="152" height="106" rx="8" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="1.8"/>
+  <line x1="52" y1="68" x2="204" y2="68" stroke="#0B1D3A" stroke-width="1.5"/>
+  <circle cx="65" cy="58" r="2.2" fill="#0B1D3A"/>
+  <circle cx="74" cy="58" r="2.2" fill="#0B1D3A"/>
+  <circle cx="83" cy="58" r="2.2" fill="#C2186A"/>
+  <!-- Abstract content lines inside browser -->
+  <line x1="68" y1="86" x2="116" y2="86" stroke="#0B1D3A" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="68" y1="99" x2="108" y2="99" stroke="#8C9BB5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="68" y1="112" x2="100" y2="112" stroke="#8C9BB5" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="68" y="125" width="44" height="14" rx="7" stroke="#C2186A" stroke-width="1.6"/>
+
+  <!-- Foreground geometric protection shield -->
+  <path d="M180 76L222 92V125C222 152.5 203.8 176.2 180 184C156.2 176.2 138 152.5 138 125V92L180 76Z" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M180 86L213 98.5V124.5C213 146.5 198.8 165.4 180 172C161.2 165.4 147 146.5 147 124.5V98.5L180 86Z" stroke="#D5DCE8" stroke-width="1.3" stroke-linejoin="round"/>
+  <!-- Berry Magenta verification checkmark -->
+  <circle cx="180" cy="128" r="18" fill="#C2186A"/>
+  <path d="M172.5 128.5L177.8 133.8L188 122.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Minimal geometric star/dot accents -->
+  <circle cx="222" cy="64" r="3" fill="#C2186A"/>
+  <circle cx="58" cy="172" r="2.5" stroke="#0B1D3A" stroke-width="1.5"/>
+  <path d="M116 32V40M112 36H120" stroke="#C2186A" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg width="280" height="220" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bastion Edge Live Human Communication minimal line-art illustration">
+  <rect width="280" height="220" fill="#FFFFFF"/>
+
+  <!-- Back right speech bubble (Team / Engineer reply) -->
+  <path d="M126 52H224C230.6 52 236 57.4 236 64V112C236 118.6 230.6 124 224 124H208V140L188 124H126C119.4 124 114 118.6 114 112V64C114 57.4 119.4 52 126 52Z" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="134" y1="76" x2="212" y2="76" stroke="#0B1D3A" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="134" y1="90" x2="196" y2="90" stroke="#8C9BB5" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Live status indicator inside bubble -->
+  <circle cx="138" cy="106" r="3.5" fill="#C2186A"/>
+  <line x1="148" y1="106" x2="178" y2="106" stroke="#C2186A" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Front left speech bubble (User question) -->
+  <path d="M56 102H154C160.6 102 166 107.4 166 114V152C166 158.6 160.6 164 154 164H88L68 180V164H56C49.4 164 44 158.6 44 152V114C44 107.4 49.4 102 56 102Z" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="88" cy="133" r="3.2" fill="#0B1D3A"/>
+  <circle cx="105" cy="133" r="3.2" fill="#C2186A"/>
+  <circle cx="122" cy="133" r="3.2" fill="#0B1D3A"/>
+
+  <!-- Live signal waves top right -->
+  <path d="M238 42C246 47 251 56 251 66" stroke="#C2186A" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M244 33C255 40 262 52 262 66" stroke="#D5DCE8" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Subtle warm coffee cup icon bottom right (human conversation feel) -->
+  <path d="M196 160H226V174C226 180.6 220.6 186 214 186H208C201.4 186 196 180.6 196 174V160Z" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M226 164H231C234.3 164 237 166.7 237 170C237 173.3 234.3 176 231 176H226" stroke="#0B1D3A" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M206 152C206 149 208 148 208 145" stroke="#C2186A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M216 152C216 149 218 148 218 145" stroke="#C2186A" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

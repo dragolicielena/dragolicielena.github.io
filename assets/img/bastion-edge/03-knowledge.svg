@@ -1,0 +1,35 @@
+<svg width="280" height="220" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bastion Edge Knowledge and Checklists minimal line-art illustration">
+  <rect width="280" height="220" fill="#FFFFFF"/>
+
+  <!-- Open minimalist guidebook -->
+  <path d="M46 58C46 54.7 48.7 52 52 52H124C133 52 140 58 140 66V166C140 160 133 156 124 156H52C48.7 156 46 153.3 46 150V58Z" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M234 58C234 54.7 231.3 52 228 52H156C147 52 140 58 140 66V166C140 160 147 156 156 156H228C231.3 156 234 153.3 234 150V58Z" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="1.8" stroke-linejoin="round"/>
+
+  <!-- Berry Magenta bookmark ribbon -->
+  <path d="M104 52V80L111 74L118 80V52H104Z" fill="#C2186A"/>
+
+  <!-- Left page: clean checklist lines -->
+  <path d="M62 92L66 96L73 88" stroke="#C2186A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="82" y1="93" x2="122" y2="93" stroke="#0B1D3A" stroke-width="1.6" stroke-linecap="round"/>
+
+  <path d="M62 114L66 118L73 110" stroke="#C2186A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="82" y1="115" x2="118" y2="115" stroke="#0B1D3A" stroke-width="1.6" stroke-linecap="round"/>
+
+  <path d="M62 136L66 140L73 132" stroke="#C2186A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="82" y1="137" x2="112" y2="137" stroke="#8C9BB5" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Right page: structured knowledge lines + mini grid -->
+  <line x1="158" y1="76" x2="214" y2="76" stroke="#0B1D3A" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="158" y1="90" x2="202" y2="90" stroke="#8C9BB5" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="158" y="106" width="56" height="32" rx="4" stroke="#D5DCE8" stroke-width="1.4"/>
+  <line x1="158" y1="122" x2="214" y2="122" stroke="#D5DCE8" stroke-width="1.3"/>
+  <line x1="186" y1="106" x2="186" y2="138" stroke="#D5DCE8" stroke-width="1.3"/>
+
+  <!-- Magnifying glass inspecting clarity -->
+  <circle cx="214" cy="144" r="20" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="2"/>
+  <circle cx="214" cy="144" r="11" stroke="#C2186A" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="229" y1="159" x2="244" y2="174" stroke="#0B1D3A" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Subtle accent spark -->
+  <path d="M48 34V42M44 38H52" stroke="#C2186A" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
