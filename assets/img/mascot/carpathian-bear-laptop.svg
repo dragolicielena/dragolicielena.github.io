@@ -1,0 +1,90 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Carpathian brown bear mascot in muted dusty purple IT hoodie with @ symbol working on a laptop with coffee">
+  <rect width="420" height="420" fill="#FFFFFF"/>
+
+  <!-- Soft ground shadow ellipse -->
+  <ellipse cx="212" cy="356" rx="126" ry="14" fill="#EFECE9"/>
+
+  <!-- Cozy Bear Body / Muted Dusty Purple IT Hoodie (#745B82) -->
+  <!-- Hood resting down behind shoulders -->
+  <path d="M132 192C122 178 134 156 158 152H262C286 156 298 178 288 192C276 206 248 214 210 214C172 214 144 206 132 192Z" fill="#5E486B" stroke="#2D1E17" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Main Hoodie Torso (broad cozy chibi shoulders) -->
+  <path d="M116 254C116 206 152 184 210 184C268 184 304 206 304 254L300 326C300 338 290 346 276 346H144C130 346 120 338 120 326L116 254Z" fill="#745B82" stroke="#2D1E17" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Soft subtle hoodie shadow on right edge -->
+  <path d="M272 194C292 208 301 228 301 256L297 325C297 335 289 343 277 343H258C272 336 278 320 279 294L280 236C280 216 277 204 272 194Z" fill="#634C70"/>
+  <!-- Collar V-seam & cream drawstrings -->
+  <path d="M178 190C188 205 232 205 242 190" stroke="#2D1E17" stroke-width="3" stroke-linecap="round"/>
+  <path d="M189 199C187 214 185 224 186 232" stroke="#F4EFEA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M231 199C233 214 235 224 234 232" stroke="#F4EFEA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="186" cy="234" r="2.6" fill="#F4EFEA" stroke="#2D1E17" stroke-width="1.4"/>
+  <circle cx="234" cy="234" r="2.6" fill="#F4EFEA" stroke="#2D1E17" stroke-width="1.4"/>
+
+  <!-- Minimalist white @ symbol centered on hoodie chest -->
+  <g transform="translate(210, 240)">
+    <circle cx="0" cy="0" r="8.5" stroke="#FFFFFF" stroke-width="2.8" fill="none"/>
+    <path d="M8.5 -8.5V3.5C8.5 7 11.2 9.2 14.4 8.5C17.8 7.7 19.8 3.6 19.2 -1.2C18.4 -9.5 11 -16 1 -16C-9.5 -16 -17.5 -8.4 -17.5 1.2C-17.5 11.2 -9.4 18 1.4 18C6.2 18 10.2 16.6 13 14.5" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Carpathian Brown Bear Head (rounder cute chibi proportions + subtle fur tufts) -->
+  <!-- Left & Right Ears -->
+  <circle cx="144" cy="96" r="26" fill="#7D5236" stroke="#2D1E17" stroke-width="3.4"/>
+  <circle cx="145" cy="98" r="14" fill="#B88968"/>
+  <circle cx="276" cy="96" r="26" fill="#7D5236" stroke="#2D1E17" stroke-width="3.4"/>
+  <circle cx="275" cy="98" r="14" fill="#B88968"/>
+
+  <!-- Main Round Head with Shaggy Carpathian Cheek Tufts -->
+  <path d="M210 74C254 74 288 102 290 140C291 154 286 164 291 170C284 174 278 176 273 182C258 197 236 204 210 204C184 204 162 197 147 182C142 176 136 174 129 170C134 164 129 154 130 140C132 102 166 74 210 74Z" fill="#7D5236" stroke="#2D1E17" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- Cute shaggy top hair tuft -->
+  <path d="M198 76C203 65 213 65 216 74C220 68 228 70 227 78" fill="#7D5236" stroke="#2D1E17" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Soft Cream Muzzle -->
+  <ellipse cx="210" cy="166" rx="34" ry="26" fill="#ECD8C3" stroke="#2D1E17" stroke-width="2.4"/>
+  <!-- Warm dark brown nose -->
+  <path d="M199 154C199 149.5 204 147 210 147C216 147 221 149.5 221 154C221 159.5 215.5 164 210 164C204.5 164 199 159.5 199 154Z" fill="#2D1E17"/>
+  <ellipse cx="206" cy="151.5" rx="3.5" ry="1.8" fill="#6B4D3E"/>
+  <!-- Calm, friendly, smart smile -->
+  <path d="M210 164V170" stroke="#2D1E17" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M197 171C201 177 207 177 210 171C213 177 219 177 223 171" stroke="#2D1E17" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Calm friendly eyes with tiny warm sparkle -->
+  <circle cx="177" cy="139" r="7.5" fill="#2D1E17"/>
+  <circle cx="174.5" cy="136.5" r="2.4" fill="#FFFFFF"/>
+  <circle cx="243" cy="139" r="7.5" fill="#2D1E17"/>
+  <circle cx="240.5" cy="136.5" r="2.4" fill="#FFFFFF"/>
+  <!-- Gentle eyebrows -->
+  <path d="M167 125C172 121 180 121 185 124" stroke="#3D261B" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M235 124C240 121 248 121 253 125" stroke="#3D261B" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Subtle warm blush cheeks -->
+  <ellipse cx="158" cy="156" rx="10" ry="5.5" fill="#C97F6D" fill-opacity="0.35"/>
+  <ellipse cx="262" cy="156" rx="10" ry="5.5" fill="#C97F6D" fill-opacity="0.35"/>
+
+  <!-- Cozy Sleeves Reaching Forward to Laptop & Coffee -->
+  <!-- Left sleeve + paw resting on laptop edge -->
+  <path d="M120 250C98 264 94 294 112 310C122 319 138 318 150 310" fill="#745B82" stroke="#2D1E17" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="144" cy="306" rx="20" ry="14" fill="#7D5236" stroke="#2D1E17" stroke-width="3"/>
+
+  <!-- Right sleeve + paw next to coffee mug -->
+  <path d="M300 250C322 264 324 294 306 310C296 319 282 318 270 310" fill="#745B82" stroke="#2D1E17" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="276" cy="306" rx="20" ry="14" fill="#7D5236" stroke="#2D1E17" stroke-width="3"/>
+
+  <!-- Minimalist Open Laptop (front center) -->
+  <!-- Laptop back lid -->
+  <rect x="136" y="274" width="148" height="80" rx="10" fill="#E6E8EE" stroke="#2D1E17" stroke-width="3.2"/>
+  <rect x="144" y="282" width="132" height="64" rx="5" fill="#F6F7FA"/>
+  <!-- Tiny cute envelope emblem on laptop lid -->
+  <rect x="197" y="304" width="26" height="18" rx="3" fill="#FFFFFF" stroke="#745B82" stroke-width="2.2"/>
+  <path d="M198 306L210 315L222 306" stroke="#745B82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Laptop base bar -->
+  <path d="M124 352H296C296 357 291 360 285 360H135C129 360 124 357 124 352Z" fill="#CFD4DF" stroke="#2D1E17" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Warm Steaming Coffee Mug (right side) -->
+  <!-- Gentle steam curls -->
+  <path d="M326 296C322 288 330 283 326 275" stroke="#8C7A8E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M339 294C335 286 343 281 339 273" stroke="#8C7A8E" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Mug handle -->
+  <path d="M352 316H360C366 316 370 320 370 326C370 332 366 336 360 336H352" stroke="#2D1E17" stroke-width="3" stroke-linecap="round"/>
+  <!-- Mug body -->
+  <path d="M312 308H354V340C354 349 347 356 338 356H328C319 356 312 349 312 340V308Z" fill="#F7EFE8" stroke="#2D1E17" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Dusty purple accent band on mug -->
+  <rect x="313.5" y="325" width="39" height="10" fill="#745B82"/>
+</svg>

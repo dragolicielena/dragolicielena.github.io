@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 Main Page Design Directions | Elena Ariadna Dragolici</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --ink: #111111;
+      --body: #333336;
+      --muted: #68686E;
+      --rule: #E6E6EA;
+      --rule-dark: #C8C8CE;
+      --navy: #0B1D3A;
+      --magenta: #C2186A;
+      --serif: 'Newsreader', Georgia, serif;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Concept Switcher Bar (review tool only) */
+    .switcher-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #111111;
+      color: #FFFFFF;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .switcher-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #B4B4BC;
+    }
+
+    .switcher-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .sw-btn {
+      border: 1px solid #3A3A40;
+      background: transparent;
+      color: #E2E2E6;
+      padding: 6px 12px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    .sw-btn:hover {
+      border-color: #FFFFFF;
+      color: #FFFFFF;
+    }
+
+    .sw-btn.is-active {
+      background: #FFFFFF;
+      color: #111111;
+      border-color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .concept { display: none; background: var(--white); min-height: calc(100vh - 52px); }
+    .concept.is-active { display: block; }
+
+    a { color: inherit; }
+
+    /* ============================================================
+       OPTION 1: SWISS EDITORIAL SPLIT (Sticky Left Rail + Work Feed)
+       ============================================================ */
+    .c1-wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 64px;
+    }
+
+    .c1-rail {
+      position: sticky;
+      top: 52px;
+      align-self: start;
+      padding: 56px 0 40px 0;
+      height: calc(100vh - 52px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid var(--rule);
+      padding-right: 40px;
+    }
+
+    .c1-name {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px 0;
+    }
+
+    .c1-role {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--muted);
+      margin: 0 0 24px 0;
+    }
+
+    .c1-bio {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--body);
+      margin: 0 0 24px 0;
+    }
+
+    .c1-meta {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.8;
+      border-top: 1px solid var(--rule);
+      padding-top: 16px;
+    }
+
+    .c1-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .c1-links a {
+      text-decoration: none;
+      color: var(--ink);
+      display: inline-flex;
+      justify-content: space-between;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .c1-links a:hover { color: var(--magenta); border-color: var(--magenta); }
+
+    .c1-main {
+      padding: 56px 0 80px 0;
+    }
+
+    .c1-section-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 28px 0;
+    }
+
+    .c1-project {
+      display: block;
+      text-decoration: none;
+      padding-bottom: 44px;
+      margin-bottom: 44px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .c1-visual {
+      border: 1px solid var(--rule);
+      padding: 36px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #FFFFFF;
+      transition: border-color 0.2s ease;
+    }
+
+    .c1-project:hover .c1-visual { border-color: var(--ink); }
+
+    .c1-project h2 {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 400;
+      margin: 0 0 8px 0;
+    }
+
+    .c1-project p {
+      font-size: 15px;
+      color: var(--body);
+      margin: 0 0 12px 0;
+      max-width: 560px;
+      line-height: 1.6;
+    }
+
+    .c1-cta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink);
+    }
+
+    .c1-quote {
+      font-family: var(--serif);
+      font-size: 20px;
+      line-height: 1.5;
+      color: var(--ink);
+      margin: 0 0 10px 0;
+    }
+
+    /* ============================================================
+       OPTION 2: QUIET TYPOGRAPHIC LETTER (Copywriter / Strategist)
+       ============================================================ */
+    .c2-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 28px 96px 28px;
+    }
+
+    .c2-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 64px;
+      font-size: 14px;
+    }
+
+    .c2-h1 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 5vw, 48px);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0 0 28px 0;
+    }
+
+    .c2-letter {
+      font-size: 17px;
+      line-height: 1.75;
+      color: var(--body);
+      margin-bottom: 52px;
+    }
+
+    .c2-letter p { margin: 0 0 18px 0; }
+
+    .c2-index-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .c2-row {
+      display: grid;
+      grid-template-columns: 44px 1fr auto;
+      gap: 16px;
+      align-items: baseline;
+      padding: 22px 0;
+      border-top: 1px solid var(--rule);
+      text-decoration: none;
+    }
+
+    .c2-row:last-of-type { border-bottom: 1px solid var(--rule); }
+    .c2-row:hover .c2-row-title { color: var(--magenta); }
+
+    .c2-row-num { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+    .c2-row-title { font-family: var(--serif); font-size: 24px; color: var(--ink); display: block; margin-bottom: 4px; }
+    .c2-row-sub { font-size: 14px; color: var(--muted); }
+    .c2-row-arrow { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+
+    .c2-quotes {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .c2-quotes blockquote {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--body);
+    }
+
+    .c2-quotes cite {
+      display: block;
+      margin-top: 10px;
+      font-style: normal;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    /* ============================================================
+       OPTION 3: VISUAL-FIRST GALLERY (Bestfolios Modern Minimal)
+       ============================================================ */
+    .c3-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 32px 84px 32px;
+    }
+
+    .c3-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+      font-size: 14px;
+    }
+
+    .c3-hero {
+      text-align: center;
+      padding: 44px 0 56px 0;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .c3-hero h1 {
+      font-family: var(--sans);
+      font-size: clamp(32px, 4.6vw, 48px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin: 0 0 16px 0;
+    }
+
+    .c3-hero p {
+      font-size: 16px;
+      color: var(--muted);
+      margin: 0 0 24px 0;
+    }
+
+    .c3-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+    }
+
+    .c3-card {
+      text-decoration: none;
+      display: block;
+    }
+
+    .c3-frame {
+      height: 310px;
+      border: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      margin-bottom: 16px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .c3-card:hover .c3-frame {
+      transform: translateY(-3px);
+      border-color: var(--ink);
+    }
+
+    .c3-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+    }
+
+    .c3-card h3 {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin: 0;
+    }
+
+    .c3-card-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .c3-card p {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .c3-stats {
+      margin-top: 64px;
+      padding: 32px 0;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .c3-stat-num {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .c3-stat-lbl {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* ============================================================
+       OPTION 4: EMAIL-NATIVE INTERACTIVE DOSSIER (Inbox Preview)
+       ============================================================ */
+    .c4-wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 28px 72px 28px;
+    }
+
+    .c4-header {
+      padding: 36px 0 28px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 28px;
+    }
+
+    .c4-header h1 {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 400;
+      margin: 0 0 6px 0;
+    }
+
+    .c4-header p {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .c4-inbox {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      border: 1px solid var(--rule-dark);
+      min-height: 520px;
+      background: #FFFFFF;
+    }
+
+    .c4-list {
+      border-right: 1px solid var(--rule);
+    }
+
+    .c4-list-head {
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--rule);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .c4-item {
+      width: 100%;
+      text-align: left;
+      background: #FFFFFF;
+      border: 0;
+      border-bottom: 1px solid var(--rule);
+      padding: 18px;
+      cursor: pointer;
+      font-family: var(--sans);
+      display: block;
+      position: relative;
+    }
+
+    .c4-item:hover { background: #FFFFFF; }
+    .c4-item.is-active::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--ink);
+    }
+
+    .c4-item-meta {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .c4-item-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .c4-item-snip {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .c4-pane {
+      padding: 32px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .c4-detail { display: none; }
+    .c4-detail.is-active { display: block; }
+
+    .c4-pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--magenta);
+      margin-bottom: 10px;
+    }
+
+    .c4-detail h2 {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 400;
+      margin: 0 0 12px 0;
+    }
+
+    .c4-detail p {
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--body);
+      margin: 0 0 20px 0;
+    }
+
+    .c4-btn {
+      display: inline-block;
+      padding: 11px 20px;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .c4-btn:hover { background: var(--magenta); color: #FFFFFF; }
+
+    @media (max-width: 860px) {
+      .c1-wrap, .c3-grid, .c4-inbox, .c2-quotes { grid-template-columns: 1fr; }
+      .c1-rail { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--rule); padding-right: 0; }
+      .c3-stats { grid-template-columns: repeat(2, 1fr); }
+      .c4-list { border-right: 0; border-bottom: 1px solid var(--rule); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Live Switcher Bar -->
+  <div class="switcher-bar">
+    <div class="switcher-label">Compare 4 Main Page Directions (Pure White)</div>
+    <div class="switcher-btns" role="tablist">
+      <button type="button" class="sw-btn is-active" data-concept="c1">01 · Swiss Split Rail</button>
+      <button type="button" class="sw-btn" data-concept="c2">02 · Quiet Editorial Letter</button>
+      <button type="button" class="sw-btn" data-concept="c3">03 · Visual Gallery Grid</button>
+      <button type="button" class="sw-btn" data-concept="c4">04 · Email-Native Inbox</button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       DIRECTION 01: SWISS EDITORIAL SPLIT
+       ========================================================= -->
+  <section id="c1" class="concept is-active">
+    <div class="c1-wrap">
+      <aside class="c1-rail">
+        <div>
+          <h1 class="c1-name">Elena Ariadna Dragolici</h1>
+          <p class="c1-role">Email &amp; Lifecycle Marketing · EN / ES / RO</p>
+          <p class="c1-bio">
+            7+ years turning campaign ideas into clean email systems, sharp copy, and practical AI workflows across B2B tech (Gcore) and B2C e-commerce (F64 Studio).
+          </p>
+          <div class="c1-meta">
+            Klaviyo · HubSpot · Bloomreach<br>
+            Stripo · Figma · Dark-Mode HTML<br>
+            Bucharest (EET) · Remote EU
+          </div>
+        </div>
+        <div class="c1-links">
+          <a href="mailto:dragolici.elena@gmail.com"><span>Email</span><span>&rarr;</span></a>
+          <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener"><span>LinkedIn</span><span>&rarr;</span></a>
+          <a href="https://github.com/kannaary" target="_blank" rel="noopener"><span>GitHub</span><span>&rarr;</span></a>
+        </div>
+      </aside>
+
+      <main class="c1-main">
+        <p class="c1-section-tag">Selected Work (2025 - 2026)</p>
+
+        <a class="c1-project" href="case-studies/bastion-edge-design-system.html">
+          <div class="c1-visual">
+            <img src="assets/img/bastion-edge/01-protection.svg" alt="Bastion Edge line-art preview" style="max-width:210px;">
+            <img src="assets/img/bastion-edge/02-setup-monitor.svg" alt="Bastion Edge setup preview" style="max-width:210px;">
+          </div>
+          <h2>Bastion Edge: B2B Brand &amp; Email Design System</h2>
+          <p>Dark Blue + Magenta token guide, Arial + Georgia typography, custom minimal line-art, and a 6-email B2B onboarding and community strategy.</p>
+          <span class="c1-cta">Open Design System &rarr;</span>
+        </a>
+
+        <a class="c1-project" href="case-studies/claude-email-dashboard.html">
+          <div class="c1-visual" style="flex-direction:column; align-items:stretch; gap:10px; max-width:100%;">
+            <div style="display:flex; justify-content:space-between; font-family:var(--mono); font-size:11px; color:var(--muted); border-bottom:1px solid var(--rule); padding-bottom:8px;">
+              <span>CLAUDE EMAIL OPS WORKSPACE</span>
+              <span>CALLS · SLACK · JIRA · HUBSPOT · STRIPO</span>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; font-size:12.5px;">
+              <div style="border:1px solid var(--rule); padding:12px;"><strong>01 Auto To-Dos</strong><br><span style="color:var(--muted);">Call transcripts + 3-day blocker nudge</span></div>
+              <div style="border:1px solid var(--rule); padding:12px;"><strong>02 Collector</strong><br><span style="color:var(--muted);">Auto-sorts updates by segment</span></div>
+              <div style="border:1px solid var(--rule); padding:12px;"><strong>03 Send Calendar</strong><br><span style="color:var(--muted);">Live metrics + weekly retro</span></div>
+            </div>
+          </div>
+          <h2>Personal Claude Dashboard for Email Operations</h2>
+          <p>Clickable anonymized simulation of the 4-module AI workspace I built to remove operational drag and protect time for creative strategy.</p>
+          <span class="c1-cta">Explore Interactive Demo &rarr;</span>
+        </a>
+
+        <div>
+          <p class="c1-section-tag">Recommendation</p>
+          <p class="c1-quote">"What sets Ariadna apart is her creative thinking and her ability to bring fresh, effective ideas to the table. She's always looking for ways to improve and optimise processes."</p>
+          <span style="font-family:var(--mono); font-size:11.5px; color:var(--muted);">Ruth Mills · Direct Manager at Gcore</span>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DIRECTION 02: QUIET TYPOGRAPHIC LETTER
+       ========================================================= -->
+  <section id="c2" class="concept">
+    <div class="c2-wrap">
+      <header class="c2-top">
+        <strong>Elena Ariadna Dragolici</strong>
+        <span style="color:var(--muted);">
+          <a href="mailto:dragolici.elena@gmail.com" style="text-decoration:none; margin-right:16px;">Email</a>
+          <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener" style="text-decoration:none;">LinkedIn</a>
+        </span>
+      </header>
+
+      <h1 class="c2-h1">I build email and lifecycle systems that people actually want to read.</h1>
+
+      <div class="c2-letter">
+        <p>
+          Over the past 7+ years across B2C e-commerce (F64 Studio) and B2B cloud/tech (Gcore), I have worked across the whole campaign cycle: strategy, plain-language copy, automated flows, A/B testing, dark-mode HTML fixes, and practical AI workflows.
+        </p>
+        <p>
+          Verified highlights include lifting engagement by 15% and helping add 10,000+ subscribers at Gcore, initiating Gcore's company LinkedIn newsletter (4,840 subscribers), and building an interactive Typeform quiz and 3 multi-channel flows at F64 that brought in 10,000+ subscribers.
+        </p>
+        <p style="font-family:var(--mono); font-size:12.5px; color:var(--muted);">
+          Tools: Klaviyo, HubSpot, Bloomreach, Stripo, Figma · Languages: English (C1), Spanish (Bilingual), Romanian (Native)
+        </p>
+      </div>
+
+      <div class="c2-index-label">Selected Projects</div>
+      <a class="c2-row" href="case-studies/bastion-edge-design-system.html">
+        <span class="c2-row-num">01</span>
+        <span>
+          <span class="c2-row-title">Bastion Edge: B2B Email Design System</span>
+          <span class="c2-row-sub">Dark Blue + Magenta tokens, minimal line-art illustrations, and 6-email lifecycle strategy</span>
+        </span>
+        <span class="c2-row-arrow">Read &rarr;</span>
+      </a>
+      <a class="c2-row" href="case-studies/claude-email-dashboard.html">
+        <span class="c2-row-num">02</span>
+        <span>
+          <span class="c2-row-title">Claude Email Ops Dashboard</span>
+          <span class="c2-row-sub">Personal 4-module AI workspace connecting calls, Slack, Jira, Stripo, and HubSpot</span>
+        </span>
+        <span class="c2-row-arrow">Demo &rarr;</span>
+      </a>
+
+      <div class="c2-quotes">
+        <blockquote>
+          "What sets Ariadna apart is her creative thinking and her ability to bring fresh, effective ideas to the table."
+          <cite>Ruth Mills · Direct Manager at Gcore</cite>
+        </blockquote>
+        <blockquote>
+          "Consistently being proactive and successfully brought new ideas to the table from her first day of boarding."
+          <cite>Cristina-Elena Rusen · F64 Studio</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DIRECTION 03: VISUAL-FIRST GALLERY GRID
+       ========================================================= -->
+  <section id="c3" class="concept">
+    <div class="c3-wrap">
+      <nav class="c3-nav">
+        <strong>Elena Ariadna Dragolici</strong>
+        <div style="display:flex; gap:24px; color:var(--muted);">
+          <a href="#c3-work" style="text-decoration:none; color:var(--ink);">Work</a>
+          <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener" style="text-decoration:none;">LinkedIn</a>
+          <a href="mailto:dragolici.elena@gmail.com" style="text-decoration:none; color:var(--ink); font-weight:600;">Get in touch &rarr;</a>
+        </div>
+      </nav>
+
+      <div class="c3-hero">
+        <h1>Email &amp; Lifecycle Marketing</h1>
+        <p>Strategy, plain-language copy, modular design systems, and practical AI workflows · EN / ES / RO</p>
+      </div>
+
+      <div id="c3-work" class="c3-grid">
+        <a class="c3-card" href="case-studies/bastion-edge-design-system.html">
+          <div class="c3-frame">
+            <img src="assets/img/bastion-edge/01-protection.svg" alt="Bastion Edge illustration" style="max-width:250px;">
+          </div>
+          <div class="c3-card-top">
+            <h3>Bastion Edge</h3>
+            <span class="c3-card-tag">B2B Design System</span>
+          </div>
+          <p>Dark Blue + Magenta token guide, minimal line-art set, and 6-email onboarding &amp; digest strategy.</p>
+        </a>
+
+        <a class="c3-card" href="case-studies/claude-email-dashboard.html">
+          <div class="c3-frame">
+            <img src="assets/img/bastion-edge/04-live-communication.svg" alt="Workflow communication preview" style="max-width:250px;">
+          </div>
+          <div class="c3-card-top">
+            <h3>Claude Email Ops Dashboard</h3>
+            <span class="c3-card-tag">Real AI Workflow</span>
+          </div>
+          <p>Personal AI workspace automating to-dos, 3-day blocker nudges, send calendars, and weekly retros.</p>
+        </a>
+      </div>
+
+      <div class="c3-stats">
+        <div>
+          <div class="c3-stat-num">7+ yrs</div>
+          <div class="c3-stat-lbl">B2B (Gcore) &amp; B2C (F64 Studio)</div>
+        </div>
+        <div>
+          <div class="c3-stat-num">+15%</div>
+          <div class="c3-stat-lbl">Engagement lift on HubSpot flows</div>
+        </div>
+        <div>
+          <div class="c3-stat-num">10,000+</div>
+          <div class="c3-stat-lbl">Subscribers via Typeform quiz (F64)</div>
+        </div>
+        <div>
+          <div class="c3-stat-num">EN · ES · RO</div>
+          <div class="c3-stat-lbl">Trilingual campaigns &amp; QA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DIRECTION 04: EMAIL-NATIVE INTERACTIVE DOSSIER (INBOX)
+       ========================================================= -->
+  <section id="c4" class="concept">
+    <div class="c4-wrap">
+      <div class="c4-header">
+        <div>
+          <h1>Elena Ariadna Dragolici</h1>
+          <p>Email &amp; Lifecycle Marketing Specialist · Klaviyo, HubSpot, Bloomreach, Stripo, Figma · EN / ES / RO</p>
+        </div>
+        <div style="display:flex; gap:18px; font-size:14px;">
+          <a href="mailto:dragolici.elena@gmail.com">dragolici.elena@gmail.com</a>
+          <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="c4-inbox">
+        <div class="c4-list">
+          <div class="c4-list-head">Portfolio Inbox · 3 Items</div>
+
+          <button type="button" class="c4-item is-active" data-c4="d1">
+            <div class="c4-item-meta"><span>01 · DESIGN SYSTEM</span><span>B2B</span></div>
+            <div class="c4-item-title">Bastion Edge: Brand &amp; Email Guide</div>
+            <div class="c4-item-snip">Dark Blue + Magenta tokens, Arial + Georgia, line-art &amp; 6-email strategy.</div>
+          </button>
+
+          <button type="button" class="c4-item" data-c4="d2">
+            <div class="c4-item-meta"><span>02 · AI WORKFLOW</span><span>INTERACTIVE</span></div>
+            <div class="c4-item-title">Claude Email Ops Dashboard</div>
+            <div class="c4-item-snip">Auto-checking to-dos, 3-day blocker nudges, send calendar &amp; weekly retro.</div>
+          </button>
+
+          <button type="button" class="c4-item" data-c4="d3">
+            <div class="c4-item-meta"><span>03 · TRACK RECORD</span><span>7+ YEARS</span></div>
+            <div class="c4-item-title">Gcore, F64 Studio &amp; Recommendations</div>
+            <div class="c4-item-snip">Verified metrics (+15% lift, 10k+ quiz) and real manager quotes.</div>
+          </button>
+        </div>
+
+        <div class="c4-pane">
+          <div id="d1" class="c4-detail is-active">
+            <span class="c4-pill">Project 01 · B2B Brand &amp; Design System</span>
+            <h2>Bastion Edge: Email Design System &amp; Lifecycle Strategy</h2>
+            <p>
+              Built around three pillars: knowledge, calm protection, and live human communication. Includes WCAG AA Dark Blue + Magenta tokens, Arial + Georgia typography, 4 editable minimal line-art SVG illustrations, 8 reusable modular blocks, and a 6-email lifecycle strategy.
+            </p>
+            <div style="display:flex; gap:16px; border:1px solid var(--rule); padding:16px; margin-bottom:24px; justify-content:center;">
+              <img src="assets/img/bastion-edge/01-protection.svg" alt="Protection" style="width:150px;">
+              <img src="assets/img/bastion-edge/03-knowledge.svg" alt="Knowledge" style="width:150px;">
+            </div>
+            <a class="c4-btn" href="case-studies/bastion-edge-design-system.html">Open full Design System &rarr;</a>
+          </div>
+
+          <div id="d2" class="c4-detail">
+            <span class="c4-pill">Project 02 · Real Personal AI Workflow</span>
+            <h2>Claude Email Ops Dashboard (Anonymized Demo)</h2>
+            <p>
+              A unified personal workspace I built inside Claude to track to-dos from calls, Slack, and Jira, auto-mark completed steps, nudge 3-day blockers politely, collect segmented monthly newsletter updates, connect HubSpot + Stripo + Slack into one calendar, and generate weekly retros.
+            </p>
+            <a class="c4-btn" href="case-studies/claude-email-dashboard.html">Explore 4-tab live demo &rarr;</a>
+          </div>
+
+          <div id="d3" class="c4-detail">
+            <span class="c4-pill">Verified Experience · Gcore &amp; F64 Studio</span>
+            <h2>7+ years across B2B cloud and B2C e-commerce</h2>
+            <p>
+              <strong>Gcore (Jan 2023 - Present):</strong> +15% engagement lift and 10,000+ subscribers on HubSpot campaigns, initiated Gcore Connect LinkedIn newsletter (4,840 subscribers), built internal AI Hub and workshops.<br><br>
+              <strong>F64 Studio (Sep 2018 - Jan 2022):</strong> Interactive Typeform quiz (10,000+ subscribers) and 3 multi-channel automated flows in Klaviyo, Bloomreach, and Newsman.<br><br>
+              <em>"What sets Ariadna apart is her creative thinking and her ability to bring fresh, effective ideas to the table."</em> (Ruth Mills, Direct Manager at Gcore)
+            </p>
+            <a class="c4-btn" href="mailto:dragolici.elena@gmail.com">Send an email &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.querySelectorAll('[data-concept]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var id = btn.getAttribute('data-concept');
+        document.querySelectorAll('[data-concept]').forEach(function (b) {
+          b.classList.toggle('is-active', b === btn);
+        });
+        document.querySelectorAll('.concept').forEach(function (sec) {
+          sec.classList.toggle('is-active', sec.id === id);
+        });
+        window.scrollTo(0, 0);
+      });
+    });
+
+    document.querySelectorAll('[data-c4]').forEach(function (item) {
+      item.addEventListener('click', function () {
+        var id = item.getAttribute('data-c4');
+        document.querySelectorAll('[data-c4]').forEach(function (i) {
+          i.classList.toggle('is-active', i === item);
+        });
+        document.querySelectorAll('.c4-detail').forEach(function (d) {
+          d.classList.toggle('is-active', d.id === id);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
