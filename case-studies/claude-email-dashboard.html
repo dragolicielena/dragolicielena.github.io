@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study 03: Personal AI Email Ops Dashboard (Claude) | Elena Ariadna Dragolici</title>
+  <meta name="description" content="System design and anonymized interactive mockup of a personal Claude dashboard connecting calls, Slack, Jira, LinkedIn, Stripo, and HubSpot for email marketing operations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">Elena Ariadna Dragolici</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#case-studies" class="active">Case Studies</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#stack">Stack</a>
+        <a href="https://github.com/kannaary" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Portfolio</a> / Case Study 03</div>
+        <p class="kicker">Real System Design · Anonymized Interactive Mockup · Claude · HubSpot · Stripo · Slack · Jira</p>
+        <h1>Personal Claude Dashboard for Frictionless Email Operations</h1>
+        <p class="lead">
+          Email marketers lose hours every week chasing updates across Slack threads, Jira tickets, meeting transcripts, spreadsheets, and ESP calendars. I built a unified dashboard inside Claude to remove that admin friction so more of my week goes to strategy, copy, design, and testing.
+        </p>
+
+        <div class="summary-strip">
+          <div>
+            <div class="summary-cell-label">Origin</div>
+            <div class="summary-cell-val">Real Personal Workflow in Claude</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Connected Sources</div>
+            <div class="summary-cell-val">Calls, Slack, Jira, HubSpot, Stripo</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Core Modules</div>
+            <div class="summary-cell-val">4 (Tasks, Collector, Calendar, Retro)</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Privacy Guardrail</div>
+            <div class="summary-cell-val">100% Fictional Data in Demo Below</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="note-box">
+          <strong>Confidentiality note:</strong> This case study documents the real system design and workflow logic I built in Claude for my own day-to-day email marketing work. To respect employer confidentiality, the interactive prototype below uses completely fictional company names, colleagues, transcripts, and metrics rather than the live implementation.
+        </div>
+
+        <p class="kicker">01 · System Architecture</p>
+        <h2>4 connected modules built around real email-team bottlenecks</h2>
+        <div class="flow-grid">
+          <div class="flow-step accent-top">
+            <div class="flow-step-num">Module 01 · Execution</div>
+            <h4>Auto-Checking To-Dos</h4>
+            <p>
+              Pulls action items from call transcripts, Slack, and Jira. Automatically detects completed steps and marks them done, keeps the call transcript visible alongside, and nudges blockers after 3 days.
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">Module 02 · Sourcing</div>
+            <h4>Monthly Update Collector</h4>
+            <p>
+              Scans LinkedIn, the company website, and Slack for publishable news, then automatically sorts every item into the exact audience segments used in monthly newsletters.
+            </p>
+          </div>
+          <div class="flow-step accent-top">
+            <div class="flow-step-num">Module 03 · Visibility</div>
+            <h4>Live Send Calendar</h4>
+            <p>
+              Connects HubSpot, Stripo, and Slack into one calendar view showing upcoming sends, template approval status, and actual post-send results in one place.
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">Module 04 · Learning</div>
+            <h4>Weekly Email Retro</h4>
+            <p>
+              Automatically generates a concise weekly summary of what worked and what to improve across every email sent that week, turning raw results into next week's tests.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">02 · Interactive Anonymized Demo</p>
+        <h2>Explore all 4 dashboard views (sample data)</h2>
+        <p>
+          Click through the four tabs below to see how the workflow operates in practice. On Tab 01, click any task to inspect its linked call transcript or simulate a HubSpot publish event to watch the auto-check behavior.
+        </p>
+
+        <div id="claude-dash-demo" class="dash-shell">
+          <div class="dash-topbar">
+            <span>CLAUDE EMAIL OPS WORKSPACE · ANONYMIZED CONCEPT SIMULATION</span>
+            <span>SYNCED: CALLS · SLACK · JIRA · HUBSPOT · STRIPO</span>
+          </div>
+
+          <div class="dash-nav" role="tablist">
+            <button type="button" class="dash-tab is-active" data-dash-tab="panel-tasks">01 To-Dos &amp; Blockers</button>
+            <button type="button" class="dash-tab" data-dash-tab="panel-collector">02 Monthly Collector</button>
+            <button type="button" class="dash-tab" data-dash-tab="panel-calendar">03 Send Calendar</button>
+            <button type="button" class="dash-tab" data-dash-tab="panel-retro">04 Weekly Retro</button>
+          </div>
+
+          <div class="dash-body">
+            <!-- Panel 1: Tasks + Transcript + 3-Day Blocker Nudge -->
+            <div id="panel-tasks" class="dash-panel is-active">
+              <div class="dash-split">
+                <div>
+                  <div class="task-list">
+                    <div class="task-row is-done" data-task-id="task-1">
+                      <div class="task-row-top">
+                        <span>Calls + Stripo + HubSpot</span>
+                        <span class="status-chip done">Auto-Done</span>
+                      </div>
+                      <strong>Patch dark-mode CTA contrast on November product digest</strong>
+                    </div>
+
+                    <div class="task-row is-selected" data-task-id="task-2">
+                      <div class="task-row-top">
+                        <span>Jira MKT-204 + Slack</span>
+                        <span class="status-chip blocked">Blocked · 3 Days</span>
+                      </div>
+                      <strong>Receive final latency benchmark chart from Product PM (@sam)</strong>
+                    </div>
+
+                    <div class="task-row" data-task-id="task-3">
+                      <div class="task-row-top">
+                        <span>Slack #webinars + HubSpot</span>
+                        <span id="task-3-chip" class="status-chip open">Tracking</span>
+                      </div>
+                      <strong>Publish segmented live-workshop reminder flow in HubSpot</strong>
+                    </div>
+                  </div>
+
+                  <div style="margin-top:16px;">
+                    <button type="button" id="sim-auto-complete" class="btn btn-outline">Simulate HubSpot Publish (Auto-Check)</button>
+                  </div>
+                </div>
+
+                <div class="transcript-drawer">
+                  <div class="kicker" style="margin-bottom:6px;">Linked Context &amp; Transcript</div>
+                  <div id="drawer-source" style="font-family:var(--mono); font-size:12px; color:var(--ink); margin-bottom:4px;"></div>
+                  <div id="drawer-owner" style="font-size:13px; color:var(--muted); margin-bottom:10px;"></div>
+                  <div id="drawer-quote" class="transcript-quote"></div>
+                  <div id="drawer-action" style="font-size:13.5px; color:var(--ink);"></div>
+                  <div id="drawer-nudge" class="nudge-box" style="display:none;"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Monthly Content Collector -->
+            <div id="panel-collector" class="dash-panel">
+              <p style="font-size:14.5px; margin-bottom:18px;">
+                Automatically scans LinkedIn posts, new website pages, and internal Slack announcements, then sorts candidate stories into our exact newsletter audience segments before drafting starts.
+              </p>
+              <div class="segment-grid">
+                <div class="segment-col">
+                  <p class="kicker" style="margin-bottom:4px;">Segment A</p>
+                  <h4>Technical Builders</h4>
+                  <div class="source-item">
+                    <div class="source-tag">Website Changelog</div>
+                    <div>Zero-downtime edge cache purge guide published in Docs.</div>
+                  </div>
+                  <div class="source-item">
+                    <div class="source-tag">Slack #releases</div>
+                    <div>New CLI deployment flag cuts build step by 30%.</div>
+                  </div>
+                </div>
+
+                <div class="segment-col">
+                  <p class="kicker" style="margin-bottom:4px;">Segment B</p>
+                  <h4>Business Decision-Makers</h4>
+                  <div class="source-item">
+                    <div class="source-tag">Company LinkedIn</div>
+                    <div>European compliance summary post hit highest saves of the month.</div>
+                  </div>
+                  <div class="source-item">
+                    <div class="source-tag">Website Case Study</div>
+                    <div>New retail migration story with verified cost-reduction breakdown.</div>
+                  </div>
+                </div>
+
+                <div class="segment-col">
+                  <p class="kicker" style="margin-bottom:4px;">Segment C</p>
+                  <h4>Active Customers</h4>
+                  <div class="source-item">
+                    <div class="source-tag">Slack #webinars</div>
+                    <div>Live Q&amp;A session scheduled for Nov 19 with engineering lead.</div>
+                  </div>
+                  <div class="source-item">
+                    <div class="source-tag">Website Blog</div>
+                    <div>5-minute onboarding checklist for new workspace admins.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Connected Calendar -->
+            <div id="panel-calendar" class="dash-panel">
+              <p style="font-size:14.5px; margin-bottom:16px;">
+                Combines Stripo build readiness, Slack sign-offs, and HubSpot send metrics in one view. Click any campaign card to inspect its connected status.
+              </p>
+              <div class="cal-grid">
+                <button type="button" class="cal-card is-selected" data-cal-id="cal-1">
+                  <div class="cal-date">Tue Nov 03 · Sent</div>
+                  <div class="cal-title">Monthly Product Digest (Builders)</div>
+                  <div class="cal-metrics">CTR: 4.8% · Unsub: 0.14%</div>
+                </button>
+                <button type="button" class="cal-card" data-cal-id="cal-2">
+                  <div class="cal-date">Thu Nov 05 · Sent</div>
+                  <div class="cal-title">Live Workshop Invite (Enterprise)</div>
+                  <div class="cal-metrics">CTR: 3.9% · 142 Signups</div>
+                </button>
+                <button type="button" class="cal-card" data-cal-id="cal-3">
+                  <div class="cal-date">Tue Nov 10 · Scheduled</div>
+                  <div class="cal-title">Customer Case Study Send</div>
+                  <div class="cal-metrics">Stripo QA: Passed · 9.8 KB</div>
+                </button>
+              </div>
+              <div id="cal-detail-box" class="note-box" style="margin-bottom:0;">
+                Tue Nov 03 · Monthly Product Digest (Developers) | Stripo: v2 Dark-Mode Approved | Slack: Signed off by PM | HubSpot Results: 4.8% CTR, 0.14% Unsub, top clicked block = API latency benchmark.
+              </div>
+            </div>
+
+            <!-- Panel 4: Automated Weekly Retro -->
+            <div id="panel-retro" class="dash-panel">
+              <p style="font-size:14.5px; margin-bottom:18px;">
+                Every Friday, the dashboard reviews all sends from the past 7 days and produces an honest two-column operational takeaway so improvements carry directly into next week's briefs.
+              </p>
+              <div class="compare-grid" style="margin:0;">
+                <div class="compare-box">
+                  <span class="compare-label good">What Went Well This Week</span>
+                  <ul class="case-points" style="margin-top:8px;">
+                    <li><strong>Direct subject line won:</strong> Plain-language changelog subject outperformed the broader marketing announcement by +1.1pp CTR.</li>
+                    <li><strong>Single-CTA focus:</strong> Workshop invite with one clear registration link drove 142 signups with minimal unsubscribes (0.11%).</li>
+                    <li><strong>Dark-mode pre-check:</strong> Catching low-contrast secondary text in Stripo before send prevented mobile rendering issues.</li>
+                  </ul>
+                </div>
+
+                <div class="compare-box">
+                  <span class="compare-label bad">What to Improve Next Week</span>
+                  <ul class="case-points" style="margin-top:8px;">
+                    <li><strong>Mobile 2-column drop-off:</strong> Secondary feature card below the fold got less than 8% of total clicks on mobile. Test a tighter single-column layout next Tuesday.</li>
+                    <li><strong>Approval bottleneck:</strong> Final quote sign-off slipped 72 hours. Trigger the Slack blocker nudge on Day 2 for time-sensitive event sends.</li>
+                    <li><strong>Segment overlap check:</strong> Exclude active workshop registrants from next week's general digest to reduce send fatigue.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">03 · Why I Built It This Way</p>
+        <h2>Removing admin drag instead of automating away human judgment</h2>
+        <div class="grid-2">
+          <div class="editorial-block">
+            <h3>What stays automated</h3>
+            <ul>
+              <li>Extracting to-dos from messy meetings, Slack threads, and Jira tickets.</li>
+              <li>Auto-checking finished steps so I never update 3 trackers manually.</li>
+              <li>Chasing 3-day blockers politely before a send deadline slips.</li>
+              <li>Collecting monthly updates across channels and pre-sorting by segment.</li>
+              <li>Compiling weekly send performance into structured improvement notes.</li>
+            </ul>
+          </div>
+          <div class="editorial-block">
+            <h3>What stays 100% human</h3>
+            <ul>
+              <li>Final angle, copy voice, and deciding what is actually worth emailing.</li>
+              <li>Layout hierarchy, visual polish, and dark-mode QA before any send goes live.</li>
+              <li>Approving sensitive stakeholder messages before sending in Slack.</li>
+              <li>Deciding which weekly retro insight becomes next week's A/B test.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center;">
+        <a class="text-link" href="ai-email-playbook.html">&larr; Previous: Case Study 02 (AI Email Playbook)</a>
+        <a class="btn" href="../index.html">Back to Portfolio Overview</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Elena Ariadna Dragolici · Case Study 03 (Personal AI Email Ops Dashboard)</div>
+      <div class="footer-links">
+        <a href="mailto:dragolici.elena@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/kannaary" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

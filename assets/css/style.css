@@ -682,6 +682,248 @@ code {
   font-size: 14.5px;
 }
 
+/* Interactive Anonymized Dashboard Demo (Case Study 03) */
+.dash-shell {
+  border: 1px solid var(--rule-strong);
+  background: var(--card);
+  margin: 24px 0 32px 0;
+}
+
+.dash-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.dash-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+}
+
+.dash-tab {
+  flex: 1 1 auto;
+  text-align: center;
+  border: 0;
+  border-right: 1px solid var(--rule);
+  background: transparent;
+  color: var(--body);
+  padding: 12px 14px;
+  font-family: var(--mono);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.dash-tab:last-child {
+  border-right: 0;
+}
+
+.dash-tab:hover {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.dash-tab.is-active {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.dash-body {
+  padding: 24px;
+}
+
+.dash-panel {
+  display: none;
+}
+
+.dash-panel.is-active {
+  display: block;
+}
+
+.dash-split {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 20px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-row {
+  border: 1px solid var(--rule);
+  padding: 14px 16px;
+  background: var(--bg);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.task-row:hover,
+.task-row.is-selected {
+  border-color: var(--ink);
+  background: var(--card);
+}
+
+.task-row.is-done {
+  opacity: 0.72;
+}
+
+.task-row-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.status-chip {
+  padding: 2px 7px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.status-chip.done {
+  background: var(--good-bg);
+  color: var(--good-ink);
+}
+
+.status-chip.blocked {
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+}
+
+.status-chip.open {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule-strong);
+}
+
+.transcript-drawer {
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  padding: 18px;
+  font-size: 14px;
+}
+
+.transcript-quote {
+  border-left: 2px solid var(--rule-strong);
+  padding-left: 12px;
+  margin: 10px 0 14px 0;
+  font-size: 13.5px;
+  color: var(--body);
+}
+
+.nudge-box {
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 12px 14px;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.segment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.segment-col {
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  padding: 16px;
+}
+
+.segment-col h4 {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 10px 0;
+}
+
+.source-item {
+  border-top: 1px solid var(--rule);
+  padding: 10px 0;
+  font-size: 13.5px;
+}
+
+.source-tag {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.cal-card {
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  padding: 16px;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--sans);
+}
+
+.cal-card:hover,
+.cal-card.is-selected {
+  border-color: var(--ink);
+  background: var(--card);
+}
+
+.cal-date {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.cal-title {
+  font-family: var(--serif);
+  font-size: 17px;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.cal-metrics {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--body);
+}
+
+@media (max-width: 820px) {
+  .dash-split,
+  .segment-grid,
+  .cal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Footer */
 .site-footer {
   padding: 40px 0 56px 0;

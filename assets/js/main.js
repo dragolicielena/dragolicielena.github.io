@@ -134,4 +134,124 @@
       });
     });
   }
+
+  // Interactive Anonymized Claude Dashboard Demo (Case Study 03)
+  const dashShell = document.getElementById('claude-dash-demo');
+  if (dashShell) {
+    // Module tab switching
+    const dashTabs = dashShell.querySelectorAll('[data-dash-tab]');
+    dashTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        const target = tab.getAttribute('data-dash-tab');
+        dashTabs.forEach(function (t) {
+          t.classList.toggle('is-active', t === tab);
+        });
+        dashShell.querySelectorAll('.dash-panel').forEach(function (panel) {
+          panel.classList.toggle('is-active', panel.id === target);
+        });
+      });
+    });
+
+    // Task selection -> update Call Transcript & Blocker Nudge side drawer
+    const taskDetails = {
+      'task-1': {
+        source: 'Zoom Call Transcript · Tue 10:15',
+        owner: 'Auto-checked from Stripo + HubSpot draft',
+        quote: '"Let us keep the November release email focused on 2 concrete features and fix the dark-mode CTA contrast before Thursday."',
+        action: 'Auto-marked Done after detecting updated dark-mode HTML uploaded to HubSpot draft #418.',
+        nudge: null
+      },
+      'task-2': {
+        source: 'Jira MKT-204 + Slack #product-launches',
+        owner: 'Waiting on Product PM (Sam) · Blocked 3 days',
+        quote: '"Sam confirmed on Monday call: I will drop the final benchmark chart in Jira MKT-204 by Tuesday afternoon so email copy can lock."',
+        action: 'Blocker threshold reached (72 hours with no Jira attachment or Slack reply).',
+        nudge: 'Drafted auto-nudge to @sam in Slack: "Hi Sam, quick check on MKT-204: we need the benchmark chart to lock Thursday\'s segment email. Can you drop it today or should we move this item to next month\'s digest?"'
+      },
+      'task-3': {
+        source: 'Slack #webinars + Call Notes',
+        owner: 'In Progress · Scheduled for Friday',
+        quote: '"For next week\'s live workshop, split reminders into two segments: registered builders vs. non-openers from invite 1."',
+        action: 'Listening for HubSpot workflow publish event to auto-check this task off.',
+        nudge: null
+      }
+    };
+
+    const drawerSource = document.getElementById('drawer-source');
+    const drawerOwner = document.getElementById('drawer-owner');
+    const drawerQuote = document.getElementById('drawer-quote');
+    const drawerAction = document.getElementById('drawer-action');
+    const drawerNudge = document.getElementById('drawer-nudge');
+
+    function showTaskDetail(taskId) {
+      const data = taskDetails[taskId];
+      if (!data) return;
+      drawerSource.textContent = data.source;
+      drawerOwner.textContent = data.owner;
+      drawerQuote.textContent = data.quote;
+      drawerAction.textContent = data.action;
+      if (data.nudge) {
+        drawerNudge.style.display = 'block';
+        drawerNudge.textContent = data.nudge;
+      } else {
+        drawerNudge.style.display = 'none';
+      }
+    }
+
+    const taskRows = dashShell.querySelectorAll('[data-task-id]');
+    taskRows.forEach(function (row) {
+      row.addEventListener('click', function () {
+        taskRows.forEach(function (r) { r.classList.remove('is-selected'); });
+        row.classList.add('is-selected');
+        showTaskDetail(row.getAttribute('data-task-id'));
+      });
+    });
+
+    // Simulate auto-check completion on Task 3
+    const simBtn = document.getElementById('sim-auto-complete');
+    if (simBtn) {
+      simBtn.addEventListener('click', function () {
+        const row3 = dashShell.querySelector('[data-task-id="task-3"]');
+        const chip3 = document.getElementById('task-3-chip');
+        if (!row3 || !chip3) return;
+        const alreadyDone = row3.classList.toggle('is-done');
+        if (alreadyDone) {
+          chip3.textContent = 'Auto-Done';
+          chip3.className = 'status-chip done';
+          simBtn.textContent = 'Reset Demo State';
+          taskDetails['task-3'].owner = 'Auto-checked from HubSpot publish event';
+          taskDetails['task-3'].action = 'Detected active HubSpot workflow "Workshop Reminder Split" and marked complete automatically.';
+        } else {
+          chip3.textContent = 'Tracking';
+          chip3.className = 'status-chip open';
+          simBtn.textContent = 'Simulate HubSpot Publish (Auto-Check)';
+          taskDetails['task-3'].owner = 'In Progress · Scheduled for Friday';
+          taskDetails['task-3'].action = 'Listening for HubSpot workflow publish event to auto-check this task off.';
+        }
+        taskRows.forEach(function (r) { r.classList.remove('is-selected'); });
+        row3.classList.add('is-selected');
+        showTaskDetail('task-3');
+      });
+    }
+
+    // Calendar card click -> show HubSpot + Stripo + Slack detail
+    const calCards = dashShell.querySelectorAll('[data-cal-id]');
+    const calDetailEl = document.getElementById('cal-detail-box');
+    const calData = {
+      'cal-1': 'Tue Nov 03 · Monthly Product Digest (Developers) | Stripo: v2 Dark-Mode Approved | Slack: Signed off by PM | HubSpot Results: 4.8% CTR, 0.14% Unsub, top clicked block = API latency benchmark.',
+      'cal-2': 'Thu Nov 05 · Live Workshop Invite (Enterprise) | Stripo: Single-Column Clean Layout | Slack: Reminder posted in #marketing | HubSpot Results: 3.9% CTR, 142 registrations, plain-text CTA beat banner button.',
+      'cal-3': 'Tue Nov 10 · Customer Case Study Send (Active Accounts) | Stripo: QA Passed (9.8 KB) | Slack: Waiting on final quote sign-off | HubSpot Status: Scheduled for 11:00 EET.'
+    };
+    calCards.forEach(function (card) {
+      card.addEventListener('click', function () {
+        calCards.forEach(function (c) { c.classList.remove('is-selected'); });
+        card.classList.add('is-selected');
+        if (calDetailEl) {
+          calDetailEl.textContent = calData[card.getAttribute('data-cal-id')] || '';
+        }
+      });
+    });
+
+    showTaskDetail('task-2');
+  }
 })();
