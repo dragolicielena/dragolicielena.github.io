@@ -219,13 +219,13 @@ p {
 
 /* Sections */
 .section {
-  padding: 60px 0;
-  border-bottom: 1px solid var(--rule);
+  padding: 52px 0;
+  border-bottom: 0;
 }
 
 .section-header {
   display: flex;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
   margin-bottom: 32px;
@@ -1198,8 +1198,8 @@ code {
 
 /* Clean Visual Work Cards (Homepage Redesign) */
 .hero-minimal {
-  padding: 68px 0 56px 0;
-  border-bottom: 1px solid var(--rule);
+  padding: 68px 0 48px 0;
+  border-bottom: 0;
 }
 
 .hero-minimal .container {
