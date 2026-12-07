@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study 01: D2C Wellness Retention System (EN + ES) | Elena Ariadna Dragolici</title>
+  <meta name="description" content="Concept Klaviyo lifecycle retention system for a 30-day D2C wellness brand with live interactive dark-mode HTML email previews in English and Spanish.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">Elena Ariadna Dragolici</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#case-studies" class="active">Case Studies</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#stack">Stack</a>
+        <a href="https://github.com/kannaary" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Portfolio</a> / Case Study 01</div>
+        <p class="kicker">Concept Build (Spec Project) · Klaviyo · D2C Retention · EN &amp; ES</p>
+        <h1>Sola Ritual: D2C Wellness Retention &amp; Repeat-Purchase System</h1>
+        <p class="lead">
+          A complete lifecycle architecture and 6 live, dark-mode-safe HTML email templates (English and Spanish) designed to move a 30-day consumable wellness brand from one-off promo blasts to habit-driven repeat orders and healthier margins.
+        </p>
+
+        <div class="summary-strip">
+          <div>
+            <div class="summary-cell-label">Project Type</div>
+            <div class="summary-cell-val">Original Concept Build</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Platform &amp; Events</div>
+            <div class="summary-cell-val">Klaviyo + Shopify Events</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Markets Built</div>
+            <div class="summary-cell-val">English + Spanish (Localized)</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Target Metrics</div>
+            <div class="summary-cell-val">2nd-Order Rate, CLV, List Health</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">01 · The Problem</p>
+        <h2>Why consumable D2C brands bleed repeat revenue after Order 1</h2>
+        <p>
+          In daily supplements and wellness, paid acquisition costs eat most of the margin on the first jar. Profit happens on Order 2, Order 3, and subscription conversion. Yet most brands break retention in three predictable ways:
+        </p>
+        <ul class="case-points">
+          <li><strong>Generic welcome emails:</strong> Sending the same "Here is 10% off" blast to everyone ignores why the buyer showed up or how they plan to use the product.</li>
+          <li><strong>Wrong replenishment timing:</strong> Triggering refill emails from <em>Order Placed</em> instead of <em>Order Delivered</em> (or forgetting to exclude active subscribers) annoys customers and misses the real "5 days left" window.</li>
+          <li><strong>Discount addiction and dirty lists:</strong> Blasting unengaged 90-day profiles with bigger promo codes hurts domain reputation in Gmail and Yahoo while training buyers to wait for sales.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">02 · Lifecycle Architecture</p>
+        <h2>4-stage Klaviyo flow map built around consumption habits</h2>
+        <p>
+          Instead of flooding the inbox, each automated flow is tied to a real consumption milestone and protected by strict exit filters so customers never receive conflicting messages.
+        </p>
+
+        <div class="flow-grid">
+          <div class="flow-step accent-top">
+            <div class="flow-step-num">Flow 01 · Day 0 to 7</div>
+            <h4>Quiz Welcome</h4>
+            <p>
+              <strong>Trigger:</strong> Submitted 2-question routine quiz (<code>quiz_goal</code>, <code>quiz_routine</code>).<br><br>
+              <strong>Logic:</strong> Delivers personalized mixing tip first, introduces <code>RITUAL10</code> cleanly, exits immediately on <code>Placed Order</code>.
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">Flow 02 · Day 3 to 14</div>
+            <h4>Post-Purchase Habit</h4>
+            <p>
+              <strong>Trigger:</strong> <code>Fulfilled Order</code> (delivered, not ordered).<br><br>
+              <strong>Logic:</strong> Zero hard sell. Helps first-time buyers attach the scoop to an existing morning habit so the jar actually gets finished.
+            </p>
+          </div>
+          <div class="flow-step accent-top">
+            <div class="flow-step-num">Flow 03 · Day 25</div>
+            <h4>Replenishment</h4>
+            <p>
+              <strong>Trigger:</strong> <code>Fulfilled Order</code> + 25 days (30-day jar).<br><br>
+              <strong>Filter:</strong> 0 repeat orders since and not an active subscriber. Presents 15% subscription upgrade vs. single-jar refill + 14-day snooze.
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">Flow 04 · Day 60</div>
+            <h4>Win-Back &amp; Sunset</h4>
+            <p>
+              <strong>Trigger:</strong> 60 days post-order + 0 clicks in 30 days.<br><br>
+              <strong>Logic:</strong> Calm 3-choice check-in (restock with <code>BACK15</code>, pause 30 days, or unsubscribe). Auto-suppresses non-clickers after 10 days.
+            </p>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>Why the 14-day snooze link matters:</strong> In Replenishment (Email 2), clicking "Remind me in 14 days instead" updates a Klaviyo profile property (<code>replenish_snooze = true</code>) rather than losing the buyer to an unsubscribe. It also reveals whether customers actually finish a jar in 30 days or 45 days.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">03 · Live Interactive Email Previews</p>
+        <h2>Test all 6 HTML templates (EN/ES, Desktop/Mobile, Light/Dark)</h2>
+        <p>
+          Every preview below loads a real standalone, table-based HTML email file from this repository (under 12 KB each, well below Gmail's 102 KB clipping limit, with explicit <code>prefers-color-scheme: dark</code> overrides). Switch language, viewport, and dark mode directly below.
+        </p>
+
+        <div id="email-preview-studio" class="preview-studio">
+          <div class="preview-toolbar">
+            <div class="control-group" role="group" aria-label="Select email">
+              <button type="button" class="ctrl-btn is-active" data-control="email" data-value="welcome">01 Welcome</button>
+              <button type="button" class="ctrl-btn" data-control="email" data-value="replenishment">02 Day-25 Refill</button>
+              <button type="button" class="ctrl-btn" data-control="email" data-value="winback">03 Day-60 Sunset</button>
+            </div>
+
+            <div class="control-group" role="group" aria-label="Select language">
+              <button type="button" class="ctrl-btn is-active" data-control="lang" data-value="en">EN</button>
+              <button type="button" class="ctrl-btn" data-control="lang" data-value="es">ES</button>
+            </div>
+
+            <div class="control-group" role="group" aria-label="Select viewport">
+              <button type="button" class="ctrl-btn is-active" data-control="view" data-value="desktop">Desktop</button>
+              <button type="button" class="ctrl-btn" data-control="view" data-value="mobile">Mobile (375px)</button>
+            </div>
+
+            <div class="control-group" role="group" aria-label="Select color scheme">
+              <button type="button" class="ctrl-btn is-active" data-control="theme" data-value="light">Light</button>
+              <button type="button" class="ctrl-btn" data-control="theme" data-value="dark">Dark Mode</button>
+            </div>
+          </div>
+
+          <div class="email-meta-bar">
+            <div>
+              <div><strong>Subject</strong> <span id="meta-subject"></span></div>
+              <div><strong>Preheader</strong> <span id="meta-preheader"></span></div>
+              <div><strong>Flow Logic</strong> <span id="meta-trigger"></span></div>
+            </div>
+            <div style="align-self:center;">
+              <a id="meta-raw-link" class="text-link" href="../emails/sola-wellness/welcome-en.html" target="_blank" rel="noopener">Open standalone HTML &rarr;</a>
+            </div>
+          </div>
+
+          <div id="email-stage" class="email-stage">
+            <div id="email-frame-wrap" class="email-frame-wrap">
+              <iframe id="email-iframe" title="Live HTML email preview" src="../emails/sola-wellness/welcome-en.html"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">04 · Personalization &amp; Localization</p>
+        <h2>Klaviyo conditional logic and natural Spanish adaptation</h2>
+        <p>
+          In Welcome Email 01, the routine tip dynamically adapts to the subscriber's zero-party quiz answer with a clean fallback so no recipient ever sees a blank block:
+        </p>
+
+<pre>{% if person|lookup:'quiz_routine' == 'coffee' %}
+  Stir 1 scoop (10g) of Neutral Hydrolyzed Peptides straight into hot coffee.
+  Dissolves clear in 10 seconds with zero taste change.
+{% elif person|lookup:'quiz_routine' == 'smoothie' %}
+  Blend 1 scoop (10g) into your morning smoothie or yogurt bowl.
+  Zero chalky texture, neutral flavor.
+{% else %}
+  Stir 1 scoop (10g) into any hot or cold drink you already have every morning.
+  Keep the jar next to your kettle so you never break the streak.
+{% endif %}</pre>
+
+        <p>
+          For the Spanish market version, copy was localized rather than machine-translated literally: phrasing was adapted to sound natural in everyday European Spanish (for example, <em>"Te quedan unos 5 desayunos en tu bote"</em> and <em>"Sin rodeos: ¿seguimos en contacto?"</em>), and pricing follows European decimal conventions (<code>28,90 EUR</code> instead of <code>EUR 28.90</code>).
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">05 · Experimentation &amp; QA</p>
+        <h2>A/B testing plan (post-Apple MPP) and pre-send QA</h2>
+        <p>
+          Because Apple Mail Privacy Protection inflates open rates, none of the primary tests below use open rate as the winning metric. Every experiment measures click behavior, repeat conversion, or revenue per recipient.
+        </p>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Flow</th>
+              <th>Hypothesis</th>
+              <th>Control vs. Variant</th>
+              <th>Decision Metric</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Welcome 01</strong></td>
+              <td>Delivering personalized usage advice before showing the discount builds higher trust and order conversion than leading with a coupon banner.</td>
+              <td>A: 10% off banner at top<br>B: Quiz routine tip first, subtle code below</td>
+              <td>Placed Order Rate &amp; Revenue per Recipient (7-day click window)</td>
+            </tr>
+            <tr>
+              <td><strong>Day-25 Refill</strong></td>
+              <td>Framing reorder timing around remaining mornings ("5 mornings left") outperforms generic urgency ("Running low?").</td>
+              <td>A: "Time to restock your collagen"<br>B: "About 5 mornings left in your jar"</td>
+              <td>Click-Through Rate &amp; Subscription Upgrade Share</td>
+            </tr>
+            <tr>
+              <td><strong>Day-25 Refill</strong></td>
+              <td>Offering a 14-day snooze link lowers unsubscribes and improves 45-day repeat purchase capture.</td>
+              <td>A: Standard reorder links only<br>B: Reorder + "Remind me in 14 days" link</td>
+              <td>Unsubscribe Rate &amp; 45-day Repeat Purchase Rate</td>
+            </tr>
+            <tr>
+              <td><strong>Day-60 Sunset</strong></td>
+              <td>Giving 3 transparent choices (restock, pause 30 days, unsubscribe) recovers lapsed buyers while cleanly pruning dead profiles.</td>
+              <td>A: Single "We miss you" 20% discount<br>B: 3-option check-in with 15% + auto-sunset</td>
+              <td>Margin-adjusted Recovery Revenue &amp; Spam Complaint Rate (&lt;0.1%)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="editorial-block soft">
+          <h3>Technical QA applied to all 6 HTML templates</h3>
+          <ul>
+            <li><strong>Size check:</strong> Every file is 9.5 to 11 KB (safe from Gmail's 102 KB message clipping).</li>
+            <li><strong>Dark-mode resilience:</strong> Explicit <code>color-scheme: light dark</code> meta tags and <code>@media (prefers-color-scheme: dark)</code> overrides keep background surfaces warm charcoal (<code>#1E1C19</code>), body copy high-contrast off-white (<code>#F2EFE9</code>), and CTA buttons legible instead of harsh auto-inverted colors.</li>
+            <li><strong>Layout safety:</strong> Semantic <code>role="presentation"</code> tables, inline styles, and Outlook MSO 600px ghost-table wrappers prevent desktop Outlook stretching while stacking cleanly at <code>max-width: 600px</code> on mobile.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center;">
+        <a class="text-link" href="../index.html">&larr; Back to Portfolio</a>
+        <a class="btn" href="ai-email-playbook.html">Next: Case Study 02 (AI Email Playbook) &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Elena Ariadna Dragolici · Case Study 01 (Concept Build)</div>
+      <div class="footer-links">
+        <a href="mailto:dragolici.elena@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/kannaary" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

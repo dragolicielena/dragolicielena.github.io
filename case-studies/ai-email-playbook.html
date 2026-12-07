@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study 02: Practical AI Email Production &amp; Critique Playbook | Elena Ariadna Dragolici</title>
+  <meta name="description" content="How Elena uses Figma MCP, Stripo, and AI tools in real email marketing workflows, where AI fails, and a 5-point Lifecycle Strategy Evaluation Rubric with before/after teardowns.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">Elena Ariadna Dragolici</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#case-studies" class="active">Case Studies</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#stack">Stack</a>
+        <a href="https://github.com/kannaary" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Portfolio</a> / Case Study 02</div>
+        <p class="kicker">Real Workflow + Evaluation Rubric · Figma MCP · Stripo · Lifecycle QA</p>
+        <h1>Practical AI Email Production &amp; Lifecycle Critique Playbook</h1>
+        <p class="lead">
+          AI makes bad email marketing faster if you let it write on autopilot. Here is the exact workflow I use to speed up layout, copy iteration, and dark-mode HTML checks without shipping generic "AI voice", followed by the 5-point rubric I use to audit AI-generated lifecycle strategies.
+        </p>
+
+        <div class="summary-strip">
+          <div>
+            <div class="summary-cell-label">Grounded In</div>
+            <div class="summary-cell-val">Real Gcore Production + AI Hub</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Core Tools</div>
+            <div class="summary-cell-val">Figma MCP, Stripo, Claude, ChatGPT</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Core Principle</div>
+            <div class="summary-cell-val">AI Drafts Speed, Human Owns Taste</div>
+          </div>
+          <div>
+            <div class="summary-cell-label">Included Below</div>
+            <div class="summary-cell-val">4-Step Loop, Rubric, 2 Teardowns</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">01 · Production Loop</p>
+        <h2>How I actually go from campaign idea to dark-mode HTML</h2>
+        <p>
+          After building an internal AI Hub and running team adoption workshops at Gcore, I narrowed my own email production workflow down to four practical steps where AI genuinely saves hours without hurting craft.
+        </p>
+
+        <div class="flow-grid">
+          <div class="flow-step accent-top">
+            <div class="flow-step-num">Step 01 · Brief &amp; Angle</div>
+            <h4>Stress-Test the Offer</h4>
+            <p>
+              Feed real context: audience segment, prior email history, real objection, and strict voice guardrails (plain English, no hype verbs, no em-dashes). Ask AI for 5 distinct angles and 3 reasons a reader would ignore the email.
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">Step 02 · Layout</div>
+            <h4>Figma + Figma MCP</h4>
+            <p>
+              Use Figma MCP to generate clean modular layout drafts quickly instead of starting from a blank frame. Manually tighten visual hierarchy: one clear headline, scannable spacing, single primary CTA above the fold.
+            </p>
+          </div>
+          <div class="flow-step accent-top">
+            <div class="flow-step-num">Step 03 · Build &amp; Fix</div>
+            <h4>Stripo + Dark Mode</h4>
+            <p>
+              Assemble reusable blocks in Stripo, export HTML, and use AI to spot broken inline styles, missing <code>alt</code> attributes, or dark-mode contrast traps. Always inspect rendered light/dark output manually before scheduling.
+            </p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">Step 04 · Voice Pass</div>
+            <h4>Human Rewrite</h4>
+            <p>
+              Read the draft out loud. Cut bloated intros, replace abstract claims with concrete numbers or real product details, and check that the subject line and preheader work together without clickbait.
+            </p>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>Guardrail prompt rule I reuse everywhere:</strong> Never ask an LLM to "write an engaging email." Give it the exact trigger event, the 1 action you want the reader to take, a banned-word list (<em>unlock, elevate, seamless, delve, game-changer</em>), and a strict word cap (under 140 words for lifecycle emails).
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">02 · Honest Limits</p>
+        <h2>4 places AI still breaks in email and lifecycle marketing</h2>
+        <div class="grid-2">
+          <div class="editorial-block">
+            <h3>1. Missing flow exit filters &amp; fatigue</h3>
+            <p>
+              LLMs routinely propose 7-email sequences triggered on purchase or signup without excluding people who already converted, opened a support ticket, or sit inside another active campaign. Left unchecked, that causes double-sends and unsubscribes.
+            </p>
+          </div>
+          <div class="editorial-block">
+            <h3>2. Defaulting to margin-killing discounts</h3>
+            <p>
+              When asked to boost retention or win-back revenue, AI immediately reaches for "25% OFF TODAY ONLY!!" instead of fixing onboarding friction, replenishment timing, or value education.
+            </p>
+          </div>
+          <div class="editorial-block">
+            <h3>3. Fragile email HTML &amp; dark-mode traps</h3>
+            <p>
+              AI often writes modern web CSS (flexbox, grid, CSS variables) that breaks in desktop Outlook, or forgets transparent PNG/dark-mode contrast rules so logos disappear on iOS Dark Mode.
+            </p>
+          </div>
+          <div class="editorial-block">
+            <h3>4. Recognizable "AI voice"</h3>
+            <p>
+              Over-polished three-part sentences, excessive exclamation marks, and empty corporate warmth make readers tune out in 2 seconds. Editing AI output back into plain human language is still mandatory.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">03 · Evaluation Framework</p>
+        <h2>5-point rubric for auditing AI-generated lifecycle strategies</h2>
+        <p>
+          Whether reviewing an AI draft for a live campaign or evaluating model outputs as a lifecycle specialist, I score every strategy or email draft out of 25 points across five concrete dimensions:
+        </p>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Dimension (1 to 5)</th>
+              <th>What a Weak Output (1 to 2) Looks Like</th>
+              <th>What a Send-Ready Output (4 to 5) Looks Like</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Trigger &amp; Filter Logic</strong></td>
+              <td>Vague timing ("send after 30 days"), missing exit filters, overlaps with broadcast promos.</td>
+              <td>Exact event trigger (e.g., <code>Fulfilled Order</code>), explicit conversion/subscriber exclusions, clear send-time caps.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Segmentation &amp; Relevance</strong></td>
+              <td>One-size-fits-all blast using only <code>{{ first_name }}</code> as "personalization."</td>
+              <td>Grounded in real behavioral or zero-party data (product bought, usage stage, quiz answer) with clean fallbacks.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Deliverability Hygiene</strong></td>
+              <td>Targets unengaged 120+ day contacts repeatedly; judges success on raw open rate.</td>
+              <td>Protects sender reputation via engagement windows, preference snooze, clear unsubscribe, and sunsetting.</td>
+            </tr>
+            <tr>
+              <td><strong>4. Copy &amp; Visual Hierarchy</strong></td>
+              <td>Cliché AI openings, walls of text, multiple competing CTAs, vague urgency.</td>
+              <td>Direct opening line, under ~150 words, plain human voice, one unmistakable primary CTA, mobile-first structure.</td>
+            </tr>
+            <tr>
+              <td><strong>5. Commercial &amp; Test Rigor</strong></td>
+              <td>Heavy default discounts with no hypothesis or attribution logic.</td>
+              <td>Protects margin first, ties offer to LTV/repeat purchase, and pairs changes with a single-variable A/B test metric.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">04 · Interactive Teardowns</p>
+        <h2>Before &amp; After: Turning generic AI drafts into real lifecycle emails</h2>
+        <p>
+          Switch between a B2C e-commerce teardown and a B2B SaaS onboarding teardown to inspect the raw AI output, the exact rubric audit, and the rewritten send-ready version.
+        </p>
+
+        <div class="teardown-tabs" role="tablist">
+          <button type="button" class="tab-btn is-active" data-teardown-tab="teardown-d2c">Teardown 01 · D2C Replenishment (Klaviyo)</button>
+          <button type="button" class="tab-btn" data-teardown-tab="teardown-b2b">Teardown 02 · B2B Product Onboarding (HubSpot)</button>
+        </div>
+
+        <!-- Teardown 1: D2C -->
+        <div id="teardown-d2c" class="teardown-panel is-active">
+          <div class="compare-grid">
+            <div class="compare-box">
+              <span class="compare-label bad">Raw AI Output · Scored 11 / 25</span>
+              <p style="font-family:var(--mono); font-size:12px; color:var(--muted); margin-bottom:10px;">
+                Trigger suggested: 30 days after Placed Order (no filters)
+              </p>
+              <p><strong>Subject:</strong> Don't Let Your Wellness Journey Stop! 25% OFF Inside!</p>
+              <p>
+                "Dear Valued Customer, in today's busy world, staying committed to your wellness journey is paramount! It has been 30 days since you unlocked the transformative power of our collagen. Don't miss out on elevating your daily routine! Click below right now to claim an exclusive 25% discount before time runs out! Also check out our blog, follow us on Instagram, and refer a friend!"
+              </p>
+              <div class="score-row"><span>Trigger &amp; Filter Logic</span><span class="score-val">2 / 5</span></div>
+              <div class="score-row"><span>Segmentation &amp; Relevance</span><span class="score-val">2 / 5</span></div>
+              <div class="score-row"><span>Deliverability Hygiene</span><span class="score-val">3 / 5</span></div>
+              <div class="score-row"><span>Copy &amp; Visual Hierarchy</span><span class="score-val">2 / 5</span></div>
+              <div class="score-row" style="border-bottom:0;"><span>Commercial &amp; Test Rigor</span><span class="score-val">2 / 5</span></div>
+            </div>
+
+            <div class="compare-box">
+              <span class="compare-label good">Human-Edited Version · Scored 23 / 25</span>
+              <p style="font-family:var(--mono); font-size:12px; color:var(--muted); margin-bottom:10px;">
+                Trigger fixed: 25 days after Fulfilled Order · Excludes subscribers &amp; recent buyers
+              </p>
+              <p><strong>Subject:</strong> About 5 mornings left in your jar</p>
+              <p>
+                "Hi Marta, if you have been adding your daily scoop since your order arrived 25 days ago, you are right at the point where most people accidentally break their streak while waiting for a refill. Month two is usually where skin hydration and nail strength become noticeably steadier. Switch to flexible monthly refills (save 15%, skip anytime) or reorder a single jar in one click. Still half full? Remind me in 14 days instead."
+              </p>
+              <div class="score-row"><span>Trigger &amp; Filter Logic</span><span class="score-val" style="color:var(--good-ink);">5 / 5</span></div>
+              <div class="score-row"><span>Segmentation &amp; Relevance</span><span class="score-val" style="color:var(--good-ink);">4 / 5</span></div>
+              <div class="score-row"><span>Deliverability Hygiene</span><span class="score-val" style="color:var(--good-ink);">5 / 5</span></div>
+              <div class="score-row"><span>Copy &amp; Visual Hierarchy</span><span class="score-val" style="color:var(--good-ink);">5 / 5</span></div>
+              <div class="score-row" style="border-bottom:0;"><span>Commercial &amp; Test Rigor</span><span class="score-val" style="color:var(--good-ink);">4 / 5</span></div>
+            </div>
+          </div>
+
+          <div class="editorial-block soft">
+            <h3>What changed and why</h3>
+            <ul>
+              <li><strong>Timing fixed:</strong> Moved from Day 30 post-order (too late after shipping) to Day 25 post-delivery, with an exclusion filter for active subscribers.</li>
+              <li><strong>Margin protected:</strong> Cut the knee-jerk 25% one-off discount and anchored the 15% savings strictly to recurring subscription conversion.</li>
+              <li><strong>Single focus:</strong> Removed competing blog/Instagram/referral links and added a 14-day snooze link to prevent unsubscribes from slower users.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Teardown 2: B2B -->
+        <div id="teardown-b2b" class="teardown-panel">
+          <div class="compare-grid">
+            <div class="compare-box">
+              <span class="compare-label bad">Raw AI Output · Scored 12 / 25</span>
+              <p style="font-family:var(--mono); font-size:12px; color:var(--muted); margin-bottom:10px;">
+                Trigger suggested: Day 3 after Free Trial Signup (sent to all signups)
+              </p>
+              <p><strong>Subject:</strong> Unlock Seamless Productivity With Our Powerful Platform!</p>
+              <p>
+                "Hello there! Welcome to the future of video creation. Our cutting-edge AI platform empowers teams across the globe to streamline workflows, elevate engagement, and drive unprecedented ROI. Have you explored all 14 of our enterprise features yet? Book a 30-minute discovery call with our sales team today or read our 20-page whitepaper!"
+              </p>
+              <div class="score-row"><span>Trigger &amp; Filter Logic</span><span class="score-val">2 / 5</span></div>
+              <div class="score-row"><span>Segmentation &amp; Relevance</span><span class="score-val">2 / 5</span></div>
+              <div class="score-row"><span>Deliverability Hygiene</span><span class="score-val">3 / 5</span></div>
+              <div class="score-row"><span>Copy &amp; Visual Hierarchy</span><span class="score-val">2 / 5</span></div>
+              <div class="score-row" style="border-bottom:0;"><span>Commercial &amp; Test Rigor</span><span class="score-val">3 / 5</span></div>
+            </div>
+
+            <div class="compare-box">
+              <span class="compare-label good">Human-Edited Version · Scored 24 / 25</span>
+              <p style="font-family:var(--mono); font-size:12px; color:var(--muted); margin-bottom:10px;">
+                Trigger fixed: Signup + 48h · Filter: <code>first_project_exported == false</code>
+              </p>
+              <p><strong>Subject:</strong> Stuck on your first 60-second draft?</p>
+              <p>
+                "Hi Alex, you created your account two days ago, and I noticed you have not exported a first test clip yet. Most new users get stuck choosing a script, not using the editor. Here is a 3-line template you can paste in right now to see a finished render in under 2 minutes (no credit card or call needed). Already testing something custom? Reply with what you are building and I will send the shortest setup guide for it."
+              </p>
+              <div class="score-row"><span>Trigger &amp; Filter Logic</span><span class="score-val" style="color:var(--good-ink);">5 / 5</span></div>
+              <div class="score-row"><span>Segmentation &amp; Relevance</span><span class="score-val" style="color:var(--good-ink);">5 / 5</span></div>
+              <div class="score-row"><span>Deliverability Hygiene</span><span class="score-val" style="color:var(--good-ink);">5 / 5</span></div>
+              <div class="score-row"><span>Copy &amp; Visual Hierarchy</span><span class="score-val" style="color:var(--good-ink);">5 / 5</span></div>
+              <div class="score-row" style="border-bottom:0;"><span>Commercial &amp; Test Rigor</span><span class="score-val" style="color:var(--good-ink);">4 / 5</span></div>
+            </div>
+          </div>
+
+          <div class="editorial-block soft">
+            <h3>What changed and why</h3>
+            <ul>
+              <li><strong>Behavioral suppression added:</strong> Only fires if the user has not completed the first activation milestone (<code>first_project_exported == false</code>), avoiding spam to active users.</li>
+              <li><strong>Friction lowered:</strong> Replaced a premature 30-minute sales call + 20-page whitepaper with a single 2-minute activation action.</li>
+              <li><strong>Reply signal built in:</strong> Asking a blunt 1-line reply question boosts genuine replies (positive inbox placement signal) and surfaces real onboarding blockers.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center;">
+        <a class="text-link" href="d2c-wellness-lifecycle.html">&larr; Previous: Case Study 01 (D2C Wellness System)</a>
+        <a class="btn" href="../index.html">Back to Portfolio Overview</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Elena Ariadna Dragolici · Case Study 02 (Practical AI Playbook)</div>
+      <div class="footer-links">
+        <a href="mailto:dragolici.elena@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/elena-ariadna-dragolici/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/kannaary" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
