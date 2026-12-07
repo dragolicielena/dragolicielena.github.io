@@ -1341,7 +1341,7 @@ code {
   }
 }
 
-/* Focus Points 3-Column Grid */
+/* Focus Points 3-Column Centered Squares */
 .focus-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1349,11 +1349,17 @@ code {
 }
 
 .focus-card {
+  aspect-ratio: 1 / 1;
   border: 1px solid var(--rule);
   border-radius: var(--radius);
   background: #FFFFFF;
   box-shadow: var(--shadow-neutral);
-  padding: 24px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 .focus-num {
@@ -1367,14 +1373,16 @@ code {
 
 .focus-card h3 {
   font-family: var(--serif);
-  font-size: 21px;
-  margin: 0 0 8px 0;
+  font-size: 20px;
+  line-height: 1.25;
+  margin: 0 0 10px 0;
 }
 
 .focus-card p {
-  font-size: 14.5px;
+  font-size: 13.5px;
   line-height: 1.55;
   margin: 0;
+  max-width: 240px;
 }
 
 /* Wide Featured AI Case Study Card */
@@ -1459,11 +1467,20 @@ code {
 }
 
 @media (max-width: 860px) {
-  .hero-split,
-  .focus-grid,
   .ai-feature-card,
   .proof-bar {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-split,
+  .focus-grid {
+    grid-template-columns: 1fr;
+  }
+  .focus-card {
+    aspect-ratio: auto;
+    padding: 28px 22px;
   }
 }
 
