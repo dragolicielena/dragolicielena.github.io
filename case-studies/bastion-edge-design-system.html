@@ -28,10 +28,10 @@
     <section class="hero">
       <div class="container">
         <div class="breadcrumb"><a href="../index.html">Portfolio</a> / Brand &amp; Email Design System</div>
-        <p class="kicker">B2B Brand + Modular Email Design System · 6 Live HTML Emails · Dark Mode Ready</p>
-        <h1>Bastion Edge: B2B Email Design System &amp; Lifecycle Library</h1>
+        <p class="kicker">B2B Brand + Modular Email Design System · Strategy &amp; Component Guide</p>
+        <h1>Bastion Edge: B2B Email Design System &amp; Lifecycle Strategy</h1>
         <p class="lead">
-          A complete, reusable B2B email design system built around three core values: <strong>knowledge</strong>, <strong>protection</strong>, and <strong>live human communication</strong>. Rebranded from real-world B2B cloud security onboarding, newsletter, and event patterns I designed, using a fresh Dark Blue + Magenta identity, minimal line-art, and zero buzzwords.
+          A reusable B2B brand and email design system built around three core values: <strong>knowledge</strong>, <strong>protection</strong>, and <strong>live human communication</strong>. Structured with a Dark Blue + Magenta identity, Arial + Georgia typography, minimal line-art, and a 6-email lifecycle strategy ready for hand-crafted email builds.
         </p>
 
         <div class="summary-strip">
@@ -48,8 +48,8 @@
             <div class="summary-cell-val">Arial (Primary) + Georgia (Secondary)</div>
           </div>
           <div>
-            <div class="summary-cell-label">Built From System</div>
-            <div class="summary-cell-val">6 Live Dark-Mode HTML Emails</div>
+            <div class="summary-cell-label">Current Scope</div>
+            <div class="summary-cell-val">Design System + 6-Email Strategy</div>
           </div>
         </div>
       </div>
@@ -222,49 +222,119 @@
 
     <section class="section">
       <div class="container">
-        <p class="kicker">04 · Live Emails Built From This System</p>
-        <h2>Inspect all 6 Bastion Edge HTML emails (Desktop/Mobile + Light/Dark)</h2>
+        <p class="kicker">04 · B2B Lifecycle Email Strategy</p>
+        <h2>6-email architecture mapped to triggers, filters, and goals</h2>
         <p>
-          Every email below is built directly from the Bastion Edge tokens and modular blocks above, covering the full B2B lifecycle: 4-step PLG verification and domain activation, a monthly knowledge digest, and a post-event + live community follow-up.
+          Every email in the Bastion Edge lifecycle solves one specific moment of user hesitation, reinforces the three brand pillars (Knowledge, Protection, Live Communication), and exits cleanly as soon as the user takes action.
         </p>
 
-        <div id="bastion-preview-studio" class="preview-studio">
-          <div class="preview-toolbar">
-            <div class="control-group" role="group" aria-label="Select Bastion Edge email" style="flex-wrap:wrap;">
-              <button type="button" class="ctrl-btn is-active" data-b-control="email" data-b-value="verify1">01 Verify + Steps</button>
-              <button type="button" class="ctrl-btn" data-b-control="email" data-b-value="verify2">02 24h Nudge</button>
-              <button type="button" class="ctrl-btn" data-b-control="email" data-b-value="verify3">03 Free Plan</button>
-              <button type="button" class="ctrl-btn" data-b-control="email" data-b-value="domain">04 Add Domain</button>
-              <button type="button" class="ctrl-btn" data-b-control="email" data-b-value="digest">05 Digest</button>
-              <button type="button" class="ctrl-btn" data-b-control="email" data-b-value="community">06 Event + Room</button>
-            </div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Email</th>
+              <th>Trigger &amp; Exit Filter</th>
+              <th>Core Message &amp; Pillar</th>
+              <th>Primary Metric</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01 · Verify + 4-Step Path</strong></td>
+              <td>Immediate on signup. Exits immediately once <code>email_verified = true</code>.</td>
+              <td><strong>Protection + Live Help:</strong> Orient the user with a 4-step setup bar (minutes, not days) and include a 24/7 live engineer strip for anyone under active attack.</td>
+              <td>Verification Rate (first 24h)</td>
+            </tr>
+            <tr>
+              <td><strong>02 · Short 24h Nudge</strong></td>
+              <td>Signup + 24h if still unverified.</td>
+              <td><strong>Protection (Zero Friction):</strong> Two friendly lines and one clear button. Removes cognitive load for people who simply got busy yesterday.</td>
+              <td>Incremental Verification Lift</td>
+            </tr>
+            <tr>
+              <td><strong>03 · Free-Plan Value Nudge</strong></td>
+              <td>Signup + 48h if still unverified. Exits if verified.</td>
+              <td><strong>Knowledge + Protection:</strong> Shifts from reminder to proof: 3 clear value rows showing what the free plan covers right away with no card required.</td>
+              <td>48h Recovery Verification Rate</td>
+            </tr>
+            <tr>
+              <td><strong>04 · Add First Domain</strong></td>
+              <td>Email verified + 2h, filter <code>domains_added = 0</code>.</td>
+              <td><strong>Knowledge + Safety:</strong> Annotated in-email UI guide showing the 2 fields to fill in, plus Monitor mode reassurance so nothing breaks during testing.</td>
+              <td>First-Domain Activation Rate</td>
+            </tr>
+            <tr>
+              <td><strong>05 · Monthly Knowledge Digest</strong></td>
+              <td>Monthly broadcast to active, engaged segments (excludes sunsetted profiles).</td>
+              <td><strong>Knowledge + Live Comm:</strong> Practical launch checklists, one clear field report, concise product updates, and upcoming live Q&amp;A / booth dates.</td>
+              <td>Click-Through Rate &amp; Q&amp;A Signups</td>
+            </tr>
+            <tr>
+              <td><strong>06 · Post-Event &amp; Community</strong></td>
+              <td>Event booth scan / webinar attendance + 24h.</td>
+              <td><strong>Live Communication:</strong> Answers the #1 question heard at the event with a short walkthrough video, 3-step community starter room, and direct human reply invite.</td>
+              <td>Demo Views, Replies &amp; Community Joins</td>
+            </tr>
+          </tbody>
+        </table>
 
-            <div class="control-group" role="group" aria-label="Select viewport">
-              <button type="button" class="ctrl-btn is-active" data-b-control="view" data-b-value="desktop">Desktop</button>
-              <button type="button" class="ctrl-btn" data-b-control="view" data-b-value="mobile">Mobile (375px)</button>
-            </div>
+        <h3 style="margin-top:28px;">Email Showcase Slots (Reserved for My Custom Designs)</h3>
+        <p>
+          These slots are intentionally left open while I design and build the final Bastion Edge emails in Figma and Stripo using the tokens and modules in this guide.
+        </p>
 
-            <div class="control-group" role="group" aria-label="Select color scheme">
-              <button type="button" class="ctrl-btn is-active" data-b-control="theme" data-b-value="light">Light</button>
-              <button type="button" class="ctrl-btn" data-b-control="theme" data-b-value="dark">Dark Mode</button>
-            </div>
-          </div>
-
-          <div class="email-meta-bar">
+        <div class="slot-grid">
+          <div class="slot-card">
             <div>
-              <div><strong>Subject</strong> <span id="bastion-subject"></span></div>
-              <div><strong>Preheader</strong> <span id="bastion-preheader"></span></div>
-              <div><strong>Flow Context</strong> <span id="bastion-context"></span></div>
+              <div class="slot-tag">Email 01 · Onboarding</div>
+              <h4>Verify + 4-Step Path</h4>
+              <p>Progress bar, shield line-art, and 24/7 human support strip.</p>
             </div>
-            <div style="align-self:center;">
-              <a id="bastion-raw-link" class="text-link" href="../emails/bastion-edge/01-verify-welcome.html" target="_blank" rel="noopener">Open standalone HTML &rarr;</a>
-            </div>
+            <div class="slot-placeholder">Email preview slot<br><code>01-verify-welcome.html</code></div>
           </div>
 
-          <div id="bastion-stage" class="email-stage">
-            <div id="bastion-frame-wrap" class="email-frame-wrap">
-              <iframe id="bastion-iframe" title="Live Bastion Edge HTML email preview" src="../emails/bastion-edge/01-verify-welcome.html"></iframe>
+          <div class="slot-card">
+            <div>
+              <div class="slot-tag">Email 02 · Onboarding</div>
+              <h4>24h Short Nudge</h4>
+              <p>Friendly two-line check-in with one primary magenta CTA.</p>
             </div>
+            <div class="slot-placeholder">Email preview slot<br><code>02-verify-nudge.html</code></div>
+          </div>
+
+          <div class="slot-card">
+            <div>
+              <div class="slot-tag">Email 03 · Onboarding</div>
+              <h4>48h Free-Plan Value</h4>
+              <p>3-row line-art breakdown showing no-card free protection.</p>
+            </div>
+            <div class="slot-placeholder">Email preview slot<br><code>03-verify-value.html</code></div>
+          </div>
+
+          <div class="slot-card">
+            <div>
+              <div class="slot-tag">Email 04 · Activation</div>
+              <h4>Add First Domain</h4>
+              <p>Annotated UI field guide + Monitor mode safety checkmarks.</p>
+            </div>
+            <div class="slot-placeholder">Email preview slot<br><code>04-add-domain.html</code></div>
+          </div>
+
+          <div class="slot-card">
+            <div>
+              <div class="slot-tag">Email 05 · Retention</div>
+              <h4>Monthly Knowledge Digest</h4>
+              <p>Checklists, field report spotlight, and live Q&amp;A dates.</p>
+            </div>
+            <div class="slot-placeholder">Email preview slot<br><code>05-monthly-digest.html</code></div>
+          </div>
+
+          <div class="slot-card">
+            <div>
+              <div class="slot-tag">Email 06 · Community</div>
+              <h4>Post-Event &amp; Live Room</h4>
+              <p>7-minute walkthrough, 3 starter steps, and direct human reply.</p>
+            </div>
+            <div class="slot-placeholder">Email preview slot<br><code>06-community-and-event.html</code></div>
           </div>
         </div>
       </div>

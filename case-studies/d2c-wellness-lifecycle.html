@@ -28,10 +28,10 @@
     <section class="hero">
       <div class="container">
         <div class="breadcrumb"><a href="../index.html">Portfolio</a> / Case Study 01</div>
-        <p class="kicker">Concept Build (Spec Project) · Klaviyo · D2C Retention · EN &amp; ES</p>
-        <h1>Sola Ritual: D2C Wellness Retention &amp; Repeat-Purchase System</h1>
+        <p class="kicker">Concept Strategy Blueprint · Klaviyo · D2C Retention · EN &amp; ES</p>
+        <h1>Sola Ritual: D2C Wellness Retention &amp; Repeat-Purchase Strategy</h1>
         <p class="lead">
-          A complete lifecycle architecture and 6 live, dark-mode-safe HTML email templates (English and Spanish) designed to move a 30-day consumable wellness brand from one-off promo blasts to habit-driven repeat orders and healthier margins.
+          A complete Klaviyo lifecycle strategy designed to move a 30-day consumable wellness brand from one-off promo blasts to habit-driven repeat orders, bilingual EN/ES localization, and healthier margins.
         </p>
 
         <div class="summary-strip">
@@ -121,51 +121,38 @@
 
     <section class="section">
       <div class="container">
-        <p class="kicker">03 · Live Interactive Email Previews</p>
-        <h2>Test all 6 HTML templates (EN/ES, Desktop/Mobile, Light/Dark)</h2>
+        <p class="kicker">03 · Email Showcase Slots (EN &amp; ES)</p>
+        <h2>3 core lifecycle emails (Reserved for My Custom Builds)</h2>
         <p>
-          Every preview below loads a real standalone, table-based HTML email file from this repository (under 12 KB each, well below Gmail's 102 KB clipping limit, with explicit <code>prefers-color-scheme: dark</code> overrides). Switch language, viewport, and dark mode directly below.
+          These preview slots are intentionally left open while I design and build the final English and localized Spanish email templates in Figma and Stripo to match the flow strategy above.
         </p>
 
-        <div id="email-preview-studio" class="preview-studio">
-          <div class="preview-toolbar">
-            <div class="control-group" role="group" aria-label="Select email">
-              <button type="button" class="ctrl-btn is-active" data-control="email" data-value="welcome">01 Welcome</button>
-              <button type="button" class="ctrl-btn" data-control="email" data-value="replenishment">02 Day-25 Refill</button>
-              <button type="button" class="ctrl-btn" data-control="email" data-value="winback">03 Day-60 Sunset</button>
-            </div>
-
-            <div class="control-group" role="group" aria-label="Select language">
-              <button type="button" class="ctrl-btn is-active" data-control="lang" data-value="en">EN</button>
-              <button type="button" class="ctrl-btn" data-control="lang" data-value="es">ES</button>
-            </div>
-
-            <div class="control-group" role="group" aria-label="Select viewport">
-              <button type="button" class="ctrl-btn is-active" data-control="view" data-value="desktop">Desktop</button>
-              <button type="button" class="ctrl-btn" data-control="view" data-value="mobile">Mobile (375px)</button>
-            </div>
-
-            <div class="control-group" role="group" aria-label="Select color scheme">
-              <button type="button" class="ctrl-btn is-active" data-control="theme" data-value="light">Light</button>
-              <button type="button" class="ctrl-btn" data-control="theme" data-value="dark">Dark Mode</button>
-            </div>
-          </div>
-
-          <div class="email-meta-bar">
+        <div class="slot-grid">
+          <div class="slot-card">
             <div>
-              <div><strong>Subject</strong> <span id="meta-subject"></span></div>
-              <div><strong>Preheader</strong> <span id="meta-preheader"></span></div>
-              <div><strong>Flow Logic</strong> <span id="meta-trigger"></span></div>
+              <div class="slot-tag">Email 01 · Welcome (EN + ES)</div>
+              <h4>Quiz Result &amp; Morning Mix</h4>
+              <p>Delivers personalized routine advice first, then a subtle 10% first-jar code (<code>RITUAL10</code>). Exits on order.</p>
             </div>
-            <div style="align-self:center;">
-              <a id="meta-raw-link" class="text-link" href="../emails/sola-wellness/welcome-en.html" target="_blank" rel="noopener">Open standalone HTML &rarr;</a>
-            </div>
+            <div class="slot-placeholder">Email preview slot<br><code>welcome-en.html</code> / <code>welcome-es.html</code></div>
           </div>
 
-          <div id="email-stage" class="email-stage">
-            <div id="email-frame-wrap" class="email-frame-wrap">
-              <iframe id="email-iframe" title="Live HTML email preview" src="../emails/sola-wellness/welcome-en.html"></iframe>
+          <div class="slot-card">
+            <div>
+              <div class="slot-tag">Email 02 · Day-25 Refill (EN + ES)</div>
+              <h4>"5 Mornings Left" Replenishment</h4>
+              <p>Triggers 25 days post-delivery. Pairs a 15% flexible subscription option with single-jar reorder and a 14-day snooze link.</p>
             </div>
+            <div class="slot-placeholder">Email preview slot<br><code>replenishment-en.html</code> / <code>replenishment-es.html</code></div>
+          </div>
+
+          <div class="slot-card">
+            <div>
+              <div class="slot-tag">Email 03 · Day-60 Sunset (EN + ES)</div>
+              <h4>3-Choice Win-Back &amp; Hygiene</h4>
+              <p>Zero-guilt check-in: restock with <code>BACK15</code>, pause 30 days, or one-click unsubscribe before auto-sunsetting.</p>
+            </div>
+            <div class="slot-placeholder">Email preview slot<br><code>winback-en.html</code> / <code>winback-es.html</code></div>
           </div>
         </div>
       </div>
@@ -242,11 +229,11 @@
         </table>
 
         <div class="editorial-block soft">
-          <h3>Technical QA applied to all 6 HTML templates</h3>
+          <h3>Technical QA standard for the final HTML templates</h3>
           <ul>
-            <li><strong>Size check:</strong> Every file is 9.5 to 11 KB (safe from Gmail's 102 KB message clipping).</li>
-            <li><strong>Dark-mode resilience:</strong> Explicit <code>color-scheme: light dark</code> meta tags and <code>@media (prefers-color-scheme: dark)</code> overrides keep background surfaces warm charcoal (<code>#1E1C19</code>), body copy high-contrast off-white (<code>#F2EFE9</code>), and CTA buttons legible instead of harsh auto-inverted colors.</li>
-            <li><strong>Layout safety:</strong> Semantic <code>role="presentation"</code> tables, inline styles, and Outlook MSO 600px ghost-table wrappers prevent desktop Outlook stretching while stacking cleanly at <code>max-width: 600px</code> on mobile.</li>
+            <li><strong>Size guardrail:</strong> Keep every email well below Gmail's 102 KB message clipping limit.</li>
+            <li><strong>Dark-mode resilience:</strong> Explicit <code>color-scheme: light dark</code> meta tags and <code>@media (prefers-color-scheme: dark)</code> overrides so contrast and CTA buttons stay sharp across Apple Mail, Gmail, and Outlook.</li>
+            <li><strong>Layout safety:</strong> Semantic <code>role="presentation"</code> tables, inline styles, and Outlook MSO 600px wrappers that stack cleanly at <code>max-width: 600px</code> on mobile.</li>
           </ul>
         </div>
       </div>
