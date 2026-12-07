@@ -1595,11 +1595,11 @@ code {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
   gap: 48px;
-  align-items: start;
+  align-items: center;
 }
 
 .quotes-col {
-  padding-top: 26px;
+  padding-top: 0;
 }
 
 .quote-item {
