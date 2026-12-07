@@ -1263,10 +1263,9 @@ code {
   animation: pawTypeLeft 7s ease-in-out infinite;
 }
 
-.bear-paw-right {
-  transform-box: fill-box;
-  transform-origin: 70% 80%;
-  animation: pawTypeAndWave 7s ease-in-out infinite;
+.bear-arm-right {
+  transform-origin: 0px 0px;
+  animation: armTypeAndWave 7s ease-in-out infinite;
 }
 
 .bear-head-group {
@@ -1302,17 +1301,17 @@ code {
   52%, 78% { transform: translateY(0px); }
 }
 
-@keyframes pawTypeAndWave {
-  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
-  7%, 21%, 35% { transform: translate(0px, 1px) rotate(0deg); }
-  14%, 28%, 42% { transform: translate(0px, -6px) rotate(0deg); }
-  /* Lift right paw up to wave hello */
-  50% { transform: translate(26px, -74px) rotate(18deg); }
-  56% { transform: translate(30px, -78px) rotate(-14deg); }
-  62% { transform: translate(26px, -74px) rotate(16deg); }
-  68% { transform: translate(30px, -78px) rotate(-12deg); }
-  74% { transform: translate(26px, -74px) rotate(12deg); }
-  84% { transform: translate(0px, 0px) rotate(0deg); }
+@keyframes armTypeAndWave {
+  0%, 100% { transform: rotate(0deg); }
+  7%, 21%, 35% { transform: rotate(2deg); }
+  14%, 28%, 42% { transform: rotate(-6deg); }
+  /* Swing entire cylindrical arm + paw smoothly up from shoulder to wave */
+  50% { transform: rotate(-126deg); }
+  56% { transform: rotate(-148deg); }
+  62% { transform: rotate(-126deg); }
+  68% { transform: rotate(-148deg); }
+  74% { transform: rotate(-130deg); }
+  85% { transform: rotate(0deg); }
 }
 
 @keyframes bearHeadTilt {
@@ -1342,7 +1341,7 @@ code {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bear-paw-left, .bear-paw-right, .bear-head-group, .bear-eyes, .coffee-steam, .screen-dot {
+  .bear-paw-left, .bear-arm-right, .bear-head-group, .bear-eyes, .coffee-steam, .screen-dot {
     animation: none !important;
   }
   .bear-hello-bubble {
