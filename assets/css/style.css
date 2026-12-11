@@ -1,29 +1,31 @@
 :root {
   --bg: #FFFFFF;
-  --surface: #FFFFFF;
+  --surface: #F2F2FD;
+  --surface-strong: #E6E6FA;
   --card: #FFFFFF;
-  --ink: #141414;
-  --body: #333336;
-  --muted: #66666B;
-  --rule: #E5E5E8;
-  --rule-strong: #C9C9CF;
-  --accent: #745B82;
-  --accent-hover: #5E486B;
-  --accent-soft: #FFFFFF;
-  --good-bg: #FFFFFF;
-  --good-ink: #1F5B35;
-  --warn-bg: #FFFFFF;
-  --warn-ink: #745B82;
-  --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
-  --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --ink: #1A2B1E;
+  --body: #2E4033;
+  --muted: #5A6B5E;
+  --rule: #E6E6FA;
+  --rule-strong: #C9C9E8;
+  --accent: #228B22;
+  --accent-hover: #1B701B;
+  --accent-soft: #F2F2FD;
+  --canary: #FFD300;
+  --good-bg: #F2F2FD;
+  --good-ink: #1B701B;
+  --warn-bg: #FFFCEB;
+  --warn-ink: #1A2B1E;
+  --serif: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --max: 980px;
   --radius: 20px;
   --radius-sm: 14px;
-  --shadow-neutral: 0 12px 30px rgba(20, 20, 24, 0.06), 0 2px 8px rgba(20, 20, 24, 0.03);
-  --shadow-hover: 0 18px 38px rgba(116, 91, 130, 0.14), 0 4px 12px rgba(116, 91, 130, 0.06);
-  --shadow-ink: 0 10px 24px rgba(20, 20, 24, 0.20);
-  --shadow-accent: 0 12px 28px rgba(116, 91, 130, 0.30);
+  --shadow-neutral: 0 12px 30px rgba(26, 43, 30, 0.06), 0 2px 8px rgba(26, 43, 30, 0.03);
+  --shadow-hover: 0 18px 38px rgba(34, 139, 34, 0.14), 0 4px 12px rgba(26, 43, 30, 0.05);
+  --shadow-ink: 0 10px 24px rgba(26, 43, 30, 0.20);
+  --shadow-accent: 0 12px 28px rgba(34, 139, 34, 0.28);
   --shadow-navy: 0 14px 32px rgba(11, 29, 58, 0.24);
 }
 
@@ -84,11 +86,11 @@ a:hover {
 
 .brand {
   font-family: var(--serif);
-  font-size: 19px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 700;
   text-decoration: none;
   color: var(--ink);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 .nav-links {
@@ -120,9 +122,9 @@ a:hover {
 
 h1, h2, h3 {
   font-family: var(--serif);
-  font-weight: 400;
+  font-weight: 600;
   color: var(--ink);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 h1 {
@@ -175,24 +177,38 @@ p {
   gap: 8px;
   padding: 12px 22px;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: none;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--accent);
   border-radius: var(--radius);
-  background: var(--ink);
+  background: var(--accent);
   color: var(--bg);
-  box-shadow: var(--shadow-ink);
+  box-shadow: var(--shadow-accent);
   cursor: pointer;
   font-family: var(--sans);
   transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .btn:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--bg);
+  box-shadow: 0 14px 30px rgba(34, 139, 34, 0.34);
+  transform: translateY(-1px);
+}
+
+.btn-dark {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+  box-shadow: var(--shadow-ink);
+}
+
+.btn-dark:hover {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--bg);
   box-shadow: var(--shadow-accent);
-  transform: translateY(-1px);
 }
 
 .btn-outline {
@@ -203,7 +219,7 @@ p {
 }
 
 .btn-outline:hover {
-  background: #FFFFFF;
+  background: var(--surface);
   border-color: var(--accent);
   color: var(--accent);
   box-shadow: var(--shadow-hover);
@@ -443,7 +459,7 @@ p {
 
 .flow-step.accent-top {
   border-top-color: var(--accent);
-  box-shadow: 0 12px 30px rgba(116, 91, 130, 0.12), 0 2px 8px rgba(116, 91, 130, 0.05);
+  box-shadow: 0 12px 30px rgba(34, 139, 34, 0.11), 0 2px 8px rgba(26, 43, 30, 0.04);
 }
 
 .flow-step-num {
@@ -708,10 +724,10 @@ code {
 /* Callout Note */
 .note-box {
   border: 1px solid var(--rule);
-  border-left: 3px solid var(--accent);
+  border-left: 4px solid var(--canary);
   border-radius: var(--radius);
-  box-shadow: 0 10px 26px rgba(116, 91, 130, 0.11), 0 2px 6px rgba(116, 91, 130, 0.04);
-  background: #FFFFFF;
+  box-shadow: 0 10px 26px rgba(26, 43, 30, 0.06), 0 2px 6px rgba(26, 43, 30, 0.03);
+  background: var(--surface);
   padding: 18px 22px;
   margin: 20px 0 24px 0;
   font-size: 14.5px;
@@ -878,10 +894,10 @@ code {
 }
 
 .nudge-box {
-  border: 1px solid var(--accent);
+  border: 1px solid var(--canary);
   border-radius: var(--radius-sm);
-  box-shadow: 0 8px 20px rgba(116, 91, 130, 0.15);
-  background: var(--accent-soft);
+  box-shadow: 0 8px 20px rgba(255, 211, 0, 0.18);
+  background: #FFFCEB;
   padding: 12px 14px;
   margin-top: 12px;
   font-size: 13px;
@@ -1380,7 +1396,7 @@ code {
 .focus-num {
   font-family: var(--mono);
   font-size: 11px;
-  color: #745B82;
+  color: var(--accent);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin-bottom: 10px;
@@ -1409,7 +1425,7 @@ code {
   border: 1px solid var(--rule);
   border-radius: var(--radius);
   background: #FFFFFF;
-  box-shadow: 0 14px 34px rgba(116, 91, 130, 0.11), 0 3px 10px rgba(20, 20, 24, 0.04);
+  box-shadow: 0 14px 34px rgba(34, 139, 34, 0.09), 0 3px 10px rgba(26, 43, 30, 0.04);
   padding: 28px;
 }
 
@@ -1420,11 +1436,11 @@ code {
 }
 
 .ai-mini-box {
-  border: 1px solid var(--rule);
+  border: 1px solid var(--surface-strong);
   border-radius: var(--radius-sm);
   padding: 14px;
-  background: #FFFFFF;
-  box-shadow: 0 6px 16px rgba(20, 20, 24, 0.04);
+  background: var(--surface);
+  box-shadow: 0 4px 12px rgba(26, 43, 30, 0.03);
   font-size: 13px;
 }
 
@@ -1473,12 +1489,19 @@ code {
 }
 
 .work-card:has(.thumb-sola) {
-  box-shadow: 0 14px 34px rgba(116, 91, 130, 0.13), 0 3px 10px rgba(116, 91, 130, 0.05);
+  box-shadow: 0 14px 34px rgba(34, 139, 34, 0.10), 0 3px 10px rgba(26, 43, 30, 0.04);
 }
 
 .work-card:has(.thumb-sola):hover {
   border-color: var(--accent);
-  box-shadow: 0 20px 44px rgba(116, 91, 130, 0.22);
+  box-shadow: 0 20px 44px rgba(34, 139, 34, 0.18);
+}
+
+.hero-highlight {
+  color: var(--accent);
+  background: linear-gradient(transparent 68%, rgba(255, 211, 0, 0.45) 68%, rgba(255, 211, 0, 0.45) 95%, transparent 95%);
+  padding: 0 3px;
+  border-radius: 4px;
 }
 
 @media (max-width: 860px) {
