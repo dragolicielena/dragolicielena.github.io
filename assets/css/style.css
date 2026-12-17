@@ -1277,6 +1277,65 @@ code {
   display: block;
 }
 
+.mascot-art-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 330px;
+  aspect-ratio: 1 / 1;
+  animation: mascotFloat 5s ease-in-out infinite;
+}
+
+.mascot-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: opacity 0.24s ease, transform 0.24s ease;
+}
+
+.mascot-img-hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(0.97);
+}
+
+.mascot-stage:hover .mascot-img-default {
+  opacity: 0;
+  transform: scale(0.97);
+}
+
+.mascot-stage:hover .mascot-img-hover {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.mascot-hello-pill {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  z-index: 2;
+  background: #FFD300;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(26, 43, 30, 0.12);
+  transform: rotate(4deg);
+  transition: transform 0.2s ease;
+}
+
+.mascot-stage:hover .mascot-hello-pill {
+  transform: rotate(-3deg) scale(1.06);
+}
+
+@keyframes mascotFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
 /* Smooth 7s Cycle: Typing (0-46%) -> Wave & "Hello!" (48-82%) -> Back to Typing */
 .bear-paw-left {
   transform-box: fill-box;
