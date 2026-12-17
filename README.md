@@ -1,6 +1,6 @@
 # Elena Ariadna Dragolici | Email & Lifecycle Marketing Portfolio
 
-Live portfolio site: **https://kannaary.github.io**
+Live portfolio site: **https://dragolicielena.github.io**
 
 Hands-on Email & Lifecycle Marketing Specialist (7+ years across B2C e-commerce at F64 Studio and B2B cloud/tech at Gcore). Trilingual in English (C1), Spanish (Bilingual), and Romanian (Native).
 
