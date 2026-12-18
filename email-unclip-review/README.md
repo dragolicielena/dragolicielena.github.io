@@ -1,0 +1,41 @@
+# email-unclip (review build)
+
+Static, browser-local HTML email weight inspector. Open `index.html` or serve this directory using `python3 -m http.server 8000`. Upload UTF-8 HTML (up to 5 MB), paste HTML, or load the example. No backend. Remote images are blocked unless explicitly enabled (enabling them can contact image/tracking servers).
+
+## Workflow
+- Analyze exact UTF-8 source size, non-overlapping byte categories, inclusive element weights, inline CSS properties, and repeated destination URLs.
+- Review suggested source edits (simple absent class selectors, recognized builder comments, candidate editor metadata). Nothing is applied without selection. Combined projection is calculated from edited source. Undo, restore and export are available.
+- Click visible elements in Browser preview to inspect their markup; use Locate in element/link views. Original/Current switching and desktop/mobile viewport controls are independent of preview mode.
+- Gmail: approximate source clipping at 102 KiB, large stylesheet and embedded image/SVG risk approximation. Classic Outlook: approximates MSO conditionals, VML buttons, selected unsupported CSS and image issues. These use Chromium, not the actual Gmail or Word engines. Test real sends with your ESP before production use.
+
+## Limitations
+This is a review build, not a fully validated replacement for the existing app. It preserves content, links and layout markup by default; CSS/metadata edits can affect ESP injection, compatibility or appearance. Review before applying. No automatic link, spacer, image or section removal. Source parser is heuristic; malformed HTML, conditional markup, dynamic templating and unusual CSS may not be fully attributed at element level. Property view covers inline CSS; URL grouping is literal, not tracking-normalized. Compatibility simulations are not certification; original automatic tip detectors and learning deck format, visual gap editing and simultaneous original/current split diff are not yet integrated. The preview does not load external styles or fonts. Remote images are opt-in. Uploaded HTML is not intended to be executed as an application. Do not send sensitive emails to external services for testing without permission.
+
+## GitHub Pages
+Copy the contents of this directory to the `email-unclip-review/` subdirectory of the portfolio repository, commit on a branch and review before merging. Do not replace an existing live email-unclip app until acceptance testing is complete. If GitHub Pages serves the main branch root, the preview URL will be `https://dragolicielena.github.io/email-unclip-review/` after deployment.
+
+## Review audit (2026-12-17)
+- Source protection: selected edits are rejected if protected text, non-editor attributes, tag structure or conditional comments change. This is a source-level guard, not a visual or compatibility guarantee.
+- CSS edit recommendations withheld for encoded classes, scripts, external stylesheets or detected template syntax. Metadata recommendations also withheld for scripts, external stylesheets and conditional references.
+- Preview hyperlinks are neutralized and common external image attributes and CSS resources removed when remote loading is disabled; sandbox and CSP are additional defenses. Preview sanitization is heuristic and not a security certification. Only analyze trusted email exports. Enabling remote images may disclose information to external hosts.
+- Repeated href cost, extra design reference examples, keyboard-accessible file upload and clearer KiB threshold labels.
+- Chromium in-memory regression tests: Sola Ritual 131.09 → 27.53 KB; byte category reconciliation, protected source signature, undo, Gmail clipping state, Outlook mode, UTF-8 upload, encoded class guard, repeated href count, and ordinary remote image/CSS/SVG request cases. No real email-client test sends; GitHub deployment has not been performed.
+
+## Review v2: feature expansion
+- Expandable parent–child tree and ranked component view; source inclusive and exclusive byte weights, inferred closure markers, source inspection and click-to-locate. Display is bounded for very large/deep documents; the tokenizer is not a full HTML5 parser.
+- Repeated inline declaration groups with counts, total and additional occurrence bytes, and per-element locations. Guidance only: no CSS consolidation applied automatically.
+- Design cost lab: exact UTF-8 snippets, selectable copies, radius, border, button text and URL, styled-anchor, table-cell padding and VML/HTML alternatives. Copy examples, not automated changes. See https://www.litmus.com/blog/a-guide-to-bulletproof-buttons-in-email-design .
+- All 200 original tips (search/topic/unread filters, progress kept locally). The original automatic audit detectors are not connected to this source-analysis model. Tips are historical source content, not independently validated.
+- Animated laptop and success assets with reduced-motion support; static worried, laptop and thumbs-up states. The resize divider supports pointer and arrow keys.
+- Real-client test workflow: export original/current HTML, exact-size fictional fixtures and a self-reported test record. Send via your ESP to authorized seed Gmail and classic Windows Outlook accounts. Compare original and optimized with different subject lines; check actual delivered HTML size, CTA, unsubscribe, image blocking, mobile, dark mode and personalization. Simulations remain available. No actual test messages sent, no real-client evidence or certification.
+- No automatic removal of links or styling, buttons, images or sections. Use the actual ESP after optimization.
+
+## Review v3: recommendation quality
+- A working-target review plan prioritizes low-expected-visual-impact edits first and stops when the 85 KiB target is reached. Selection is explicit; nothing applies automatically. All groups still require review.
+- Unmatched general class selectors are advisory only, and client-added classes such as ExternalClass and ReadMsgBody are retained. Automatic CSS candidates are restricted to recognized builder-style class prefixes. External CSS imports, detected dynamic template directives, encoded classes and scripts block uncertain edits. This is intentionally conservative, not proof of unused CSS.
+- Exact adjacent duplicate inline declarations can be removed only in a narrow supported subset; fallbacks, complex values, conditional markup, style-attribute selectors, external CSS and dynamic templates are protected. The source signature normalizes only the permitted exact duplicate declarations.
+- Conventional prose comments are offered separately for explicit final-export review. Conditional comments, suspicious directives and dynamic templates are protected; documentation can still matter to an ESP, so review before applying. Source details show the first 20 candidates per group.
+- Repeated links distinguish nearby targets, cross-block links, possible nested anchors, protected unsubscribe labels and Outlook fallback destinations. No link removal is automatic. Link comparisons normalize ampersand entities, not tracking parameters.
+- Repeated inline styles have an illustrative **net** shared-class byte estimate charging the new class and stylesheet overhead. If it is negative or cannot be measured, retain inline. A positive estimate is not a compatibility guarantee and is never applied automatically.
+- Evidence panels distinguish ordinary comments, compatibility markup, embedded images and unmatched general classes. Below the working target, further optimization is optional.
+- Local Chromium: `python tests/regression.py` and `python tests/recommendations.py` pass. The original fictional sample reaches 27.22 KiB from 131.09 KiB if all eligible source edits are explicitly selected. The review plan selects fewer groups. Six public-source blobs were retrieved via GitHub and checked with focused tokenizer/comment and duplicate-inline rules; see `tests/public-corpus-audit.md`. Full browser corpus test requires internet access and is provided as `python tests/public_templates.py` (not executed here). No actual Gmail/Outlook delivery tests were performed. Public source files are not redistributed in this package.
